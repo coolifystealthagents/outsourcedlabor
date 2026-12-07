@@ -1,1 +1,0 @@
-import { getAug20Metadata, renderAug20Article } from '../../aug20-content'; const publicationDate = '2026-08-20'; export const generateMetadata=async()=>getAug20Metadata('filipino-article-proof-boundaries'); export default function Page(){return renderAug20Article('filipino-article-proof-boundaries')}

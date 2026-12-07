@@ -6,7 +6,7 @@ const base='https://outsourcedlabor.com';
 const aug19Paths=Object.entries(aug19Meta).map(([slug,value])=>`/${(value as {family:string}).family}/${slug}`);
 
 export async function GET(){
-  const pages=['','/services','/blog','/blog/top-30-outsourced-labor-companies','/research','/contact-us','/privacy','/terms','/cancellation-policy'];
+  const pages=['','/services','/blog','/research','/contact-us','/privacy','/terms','/cancellation-policy'];
   const blogPages=Array.from({length:Math.max(1,Math.ceil(blogPosts.length/20))},(_,index)=>index+1).filter(page=>page>1).map(page=>`/blog/page/${page}`);
   const urls=Array.from(new Set([...aug19Paths,...pages,...fleetServices.map(service=>`/services/${service.slug}`),...blogPosts.map(post=>`/blog/${post.slug}`),...blogPages,...researchPosts.map(post=>`/research/${post.slug}`)]));
   const xml=`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(path=>`<url><loc>${base}${path}</loc></url>`).join('')}</urlset>`;

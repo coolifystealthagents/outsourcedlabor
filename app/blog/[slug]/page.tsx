@@ -1,36 +1,7 @@
 import { notFound } from 'next/navigation';
 import { CTA, Footer, Header, JsonLd } from '../../components';
 import { blogDetails, blogPosts, site } from '../../data';
-import { articles as aug20Articles, getAug20Metadata, renderAug20Article } from '../../aug20-content';
-import { aug21Articles, getAug21Metadata, renderAug21Article } from '../../aug21-content';
-import { aug23Slugs, getAug23Metadata, renderAug23Article } from '../../aug23-content';
-import { aug31BlogArticles, getAug31BlogMetadata, renderAug31BlogArticle } from '../../aug31-content';
-import { sep1BlogArticles, getSep1BlogMetadata, renderSep1BlogArticle } from '../../sep1-content';
-import { sep2BlogArticles, getSep2BlogMetadata, renderSep2BlogArticle } from '../../sep2-content';
-import { sep3BlogArticles, getSep3BlogMetadata, renderSep3BlogArticle } from '../../sep3-content';
-import { sep4BlogArticles, getSep4BlogMetadata, renderSep4BlogArticle } from '../../sep4-content';
-import { sep7BlogArticles, getSep7BlogMetadata, renderSep7BlogArticle } from '../../sep7-content';
-import { sep8BlogArticles, getSep8BlogMetadata, renderSep8BlogArticle } from '../../sep8-content';
-import { sep9BlogArticles, getSep9BlogMetadata, renderSep9BlogArticle } from '../../sep9-content';
-import { sep10BlogArticles, getSep10BlogMetadata, renderSep10BlogArticle } from '../../sep10-content';
-import { sep14BlogArticles, getSep14BlogMetadata, renderSep14BlogArticle } from '../../sep14-content';
-import { sep18BlogArticles, getSep18BlogMetadata, renderSep18BlogArticle } from '../../sep18-content';
 import { sep22BlogArticles, getSep22BlogMetadata, renderSep22BlogArticle } from '../../sep22-content';
-import { sep23BlogArticles, getSep23BlogMetadata, renderSep23BlogArticle } from '../../sep23-content';
-import { sep24BlogArticles, getSep24BlogMetadata, renderSep24BlogArticle } from '../../sep24-content';
-import { sep25BlogArticles, getSep25BlogMetadata, renderSep25BlogArticle } from '../../sep25-content';
-import { sep28BlogArticles, getSep28BlogMetadata, renderSep28BlogArticle } from '../../sep28-content';
-import { oct2BlogArticles, getOct2BlogMetadata, renderOct2BlogArticle } from '../../oct2-content';
-import { oct5BlogSlugs, getOct5BlogMetadata, renderOct5BlogArticle } from '../../oct5-content';
-import { oct8BlogSlugs, getOct8BlogMetadata, renderOct8BlogArticle } from '../../oct8-content';
-import { oct12BlogSlugs, getOct12BlogMetadata, renderOct12BlogArticle } from '../../oct12-content';
-import { oct13BlogSlugs, getOct13BlogMetadata, renderOct13BlogArticle } from '../../oct13-content';
-import { oct22BlogSlugs, getOct22BlogMetadata, renderOct22BlogArticle } from '../../oct22-content';
-import PhilippinesContinuityArticle, {
-  continuityDescription,
-  continuitySlug,
-  continuityTitle,
-} from './philippines-continuity-article';
 
 export function generateStaticParams() {
   return blogPosts.map((post) => ({ slug: post.slug }));
@@ -38,40 +9,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  if (oct22BlogSlugs.has(slug as never)) return getOct22BlogMetadata(slug);
-  if (oct13BlogSlugs.has(slug as never)) return getOct13BlogMetadata(slug);
-  if (oct12BlogSlugs.has(slug as never)) return getOct12BlogMetadata(slug);
-  if (oct8BlogSlugs.has(slug as never)) return getOct8BlogMetadata(slug);
-  if (oct5BlogSlugs.has(slug as never)) return getOct5BlogMetadata(slug);
-  if (oct2BlogArticles[slug]) return getOct2BlogMetadata(slug);
-  if (sep28BlogArticles[slug]) return getSep28BlogMetadata(slug);
-  if (sep25BlogArticles[slug]) return getSep25BlogMetadata(slug);
-  if (sep24BlogArticles[slug]) return getSep24BlogMetadata(slug);
-  if (sep23BlogArticles[slug]) return getSep23BlogMetadata(slug);
   if (sep22BlogArticles[slug]) return getSep22BlogMetadata(slug);
-  if (sep18BlogArticles[slug]) return getSep18BlogMetadata(slug);
-  if (sep14BlogArticles[slug]) return getSep14BlogMetadata(slug);
-  if (sep10BlogArticles[slug]) return getSep10BlogMetadata(slug);
-  if (sep9BlogArticles[slug]) return getSep9BlogMetadata(slug);
-  if (sep8BlogArticles[slug]) return getSep8BlogMetadata(slug);
-  if (sep7BlogArticles[slug]) return getSep7BlogMetadata(slug);
-  if (sep4BlogArticles[slug]) return getSep4BlogMetadata(slug);
-  if (sep3BlogArticles[slug]) return getSep3BlogMetadata(slug);
-  if (sep2BlogArticles[slug]) return getSep2BlogMetadata(slug);
-  if (sep1BlogArticles[slug]) return getSep1BlogMetadata(slug);
-  if (aug31BlogArticles[slug]) return getAug31BlogMetadata(slug);
-  if (aug20Articles[slug]) return getAug20Metadata(slug);
-  if (aug21Articles[slug]) return getAug21Metadata(slug);
-  if (aug23Slugs.has(slug)) return getAug23Metadata(slug);
-  if (slug === continuitySlug) {
-    const canonical = `https://${site.domain.toLowerCase()}/blog/${continuitySlug}`;
-    return {
-      title: continuityTitle,
-      description: continuityDescription,
-      alternates: { canonical },
-      openGraph: { title: continuityTitle, description: continuityDescription, url: canonical, type: 'article' },
-    };
-  }
   const post = blogPosts.find((item) => item.slug === slug);
   const detail = (blogDetails as Record<string, BlogDetail | undefined>)[slug];
   const canonical = `https://${site.domain.toLowerCase()}/blog/${slug}`;
@@ -124,32 +62,7 @@ const serviceHandoffs: Record<string, ServiceHandoff> = {
 
 export default async function Post({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  if (oct22BlogSlugs.has(slug as never)) return renderOct22BlogArticle(slug);
-  if (oct13BlogSlugs.has(slug as never)) return renderOct13BlogArticle(slug);
-  if (oct12BlogSlugs.has(slug as never)) return renderOct12BlogArticle(slug);
-  if (oct8BlogSlugs.has(slug as never)) return renderOct8BlogArticle(slug);
-  if (oct5BlogSlugs.has(slug as never)) return renderOct5BlogArticle(slug);
-  if (oct2BlogArticles[slug]) return renderOct2BlogArticle(slug);
-  if (sep28BlogArticles[slug]) return renderSep28BlogArticle(slug);
-  if (sep25BlogArticles[slug]) return renderSep25BlogArticle(slug);
-  if (sep24BlogArticles[slug]) return renderSep24BlogArticle(slug);
-  if (sep23BlogArticles[slug]) return renderSep23BlogArticle(slug);
   if (sep22BlogArticles[slug]) return renderSep22BlogArticle(slug);
-  if (sep18BlogArticles[slug]) return renderSep18BlogArticle(slug);
-  if (sep14BlogArticles[slug]) return renderSep14BlogArticle(slug);
-  if (sep10BlogArticles[slug]) return renderSep10BlogArticle(slug);
-  if (sep9BlogArticles[slug]) return renderSep9BlogArticle(slug);
-  if (sep8BlogArticles[slug]) return renderSep8BlogArticle(slug);
-  if (sep7BlogArticles[slug]) return renderSep7BlogArticle(slug);
-  if (sep4BlogArticles[slug]) return renderSep4BlogArticle(slug);
-  if (sep3BlogArticles[slug]) return renderSep3BlogArticle(slug);
-  if (sep2BlogArticles[slug]) return renderSep2BlogArticle(slug);
-  if (sep1BlogArticles[slug]) return renderSep1BlogArticle(slug);
-  if (aug31BlogArticles[slug]) return renderAug31BlogArticle(slug);
-  if (aug20Articles[slug]) return renderAug20Article(slug);
-  if (aug21Articles[slug]) return renderAug21Article(slug);
-  if (aug23Slugs.has(slug)) return renderAug23Article(slug);
-  if (slug === continuitySlug) return <PhilippinesContinuityArticle />;
   const post = blogPosts.find((item) => item.slug === slug);
   if (!post) notFound();
   const detail = (blogDetails as Record<string, BlogDetail | undefined>)[post.slug];
