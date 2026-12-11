@@ -1,0 +1,217 @@
+[
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/account-mapping-service",
+        "title": "Account Maps for Larger Opportunities",
+        "image": "/service-catalog/account-mapping-service.jpg"
+      },
+      {
+        "path": "/services/buying-signal-monitoring",
+        "title": "Buying-Signal Monitoring Service",
+        "image": "/service-catalog/buying-signal-monitoring.jpg"
+      },
+      {
+        "path": "/services/crm-data-stewardship",
+        "title": "CRM Data Stewardship",
+        "image": "/refresh-20261113/service6.webp"
+      },
+      {
+        "path": "/services/sales-list-cleaning-and-suppression",
+        "title": "CRM List Cleanup and Suppression",
+        "image": "/service-catalog/sales-list-cleaning-and-suppression.jpg"
+      },
+      {
+        "path": "/services/logistics-exception-management",
+        "title": "Delivery Exception Management Services",
+        "image": "/service-catalog/logistics-exception-management.jpg"
+      },
+      {
+        "path": "/services/demand-forecasting-support",
+        "title": "Demand Forecasting & Stock Level Planning",
+        "image": "/service-catalog/demand-forecasting-support.jpg"
+      },
+      {
+        "path": "/services/freight-brokerage-back-office-support",
+        "title": "Freight Operations Support: Check Calls & Carrier Coordination",
+        "image": "/service-catalog/freight-brokerage-back-office-support.jpg"
+      },
+      {
+        "path": "/services/inventory-administration",
+        "title": "Inventory Administration",
+        "image": "/service-catalog/inventory-administration.jpg"
+      },
+      {
+        "path": "/services/b2b-account-research",
+        "title": "Market and Account Research Support",
+        "image": "/service-catalog/b2b-account-research.jpg"
+      },
+      {
+        "path": "/services/order-operations",
+        "title": "Order Operations",
+        "image": "/service-catalog/order-operations.jpg"
+      },
+      {
+        "path": "/services/logistics-order-processing-outsourcing",
+        "title": "Order Processing & Claims Back-Office Support",
+        "image": "/service-catalog/logistics-order-processing-outsourcing.jpg"
+      },
+      {
+        "path": "/services/vendor-coordination",
+        "title": "Vendor Coordination",
+        "image": "/service-catalog/vendor-coordination.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/month-end-ap-close-support",
+        "title": "Month-End Closing Support for Accounts Payable",
+        "image": "/service-catalog/month-end-ap-close-support.jpg"
+      },
+      {
+        "path": "/services/outsourced-bookkeeping-services",
+        "title": "Offshore Bookkeeping Support Team",
+        "image": "/service-catalog/outsourced-bookkeeping-services.jpg"
+      },
+      {
+        "path": "/services/accounts-payable-outsourcing-philippines",
+        "title": "Outsourced Accounts Payable Processing & Vendor Invoice Verification",
+        "image": "/service-catalog/accounts-payable-outsourcing-philippines.jpg"
+      },
+      {
+        "path": "/services/payroll-reporting-services",
+        "title": "Payroll Reporting and Compliance Reports",
+        "image": "/service-catalog/payroll-reporting-services.jpg"
+      },
+      {
+        "path": "/services/vendor-payment-scheduling",
+        "title": "Vendor Payment Preparation & Payment Terms Scheduling",
+        "image": "/service-catalog/vendor-payment-scheduling.jpg"
+      },
+      {
+        "path": "/services/vendor-statement-reconciliation",
+        "title": "Vendor Statement Reconciliation & Discrepancy Resolution",
+        "image": "/service-catalog/vendor-statement-reconciliation.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/client-success-administrator",
+        "title": "Client Success Administrator Staffing",
+        "image": "/service-catalog/client-success-administrator.jpg"
+      },
+      {
+        "path": "/services/customer-database-updating",
+        "title": "Customer Database Maintenance from Call Information",
+        "image": "/service-catalog/customer-database-updating.jpg"
+      },
+      {
+        "path": "/services/outsourced-customer-escalation-management-philippines",
+        "title": "Customer Escalation Management Staffing in the Philippines",
+        "image": "/service-catalog/outsourced-customer-escalation-management-philippines.jpg"
+      },
+      {
+        "path": "/services/remote-customer-feedback-analysis-philippines",
+        "title": "Customer Feedback Analysis & Reporting Support from Filipino Analysts",
+        "image": "/service-catalog/remote-customer-feedback-analysis-philippines.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sales & marketing",
+    "items": [
+      {
+        "path": "/services/lead-research-virtual-assistant",
+        "title": "Lead Research Virtual Assistant Services",
+        "image": "/service-catalog/lead-research-virtual-assistant.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/operations-dispatch",
+        "title": "Operations Dispatch",
+        "image": "/refresh-20261113/service10.webp"
+      },
+      {
+        "path": "/services/logistics-dispatch-outsourcing",
+        "title": "Outsourced Truck Dispatch Services",
+        "image": "/service-catalog/logistics-dispatch-outsourcing.jpg"
+      },
+      {
+        "path": "/services/procurement-follow-up",
+        "title": "Procurement Follow-Up",
+        "image": "/refresh-20261113/service7.webp"
+      },
+      {
+        "path": "/services/project-manager-outsourcing",
+        "title": "Remote Project Coordination and Operations Follow-Up Support",
+        "image": "/service-catalog/project-manager-outsourcing.jpg"
+      },
+      {
+        "path": "/services/workforce-scheduling",
+        "title": "Workforce Scheduling",
+        "image": "/refresh-20261113/service1.webp"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/quality-audit-support",
+        "title": "Quality Audit Support",
+        "image": "/service-catalog/quality-audit-support.jpg"
+      },
+      {
+        "path": "/services/remote-procurement-spend-analysis-philippines",
+        "title": "Remote Procurement Spend Analysis and Reporting Support",
+        "image": "/service-catalog/remote-procurement-spend-analysis-philippines.jpg"
+      },
+      {
+        "path": "/services/remote-product-data-entry-services-philippines",
+        "title": "Remote Product Data Entry & Catalog Updates from Filipino Specialists",
+        "image": "/service-catalog/remote-product-data-entry-services-philippines.jpg"
+      },
+      {
+        "path": "/services/outbound-response-tracking",
+        "title": "Response Pattern Tracking by Segment",
+        "image": "/service-catalog/outbound-response-tracking.jpg"
+      },
+      {
+        "path": "/services/shipment-tracking-and-status-support",
+        "title": "Shipment Tracking & Delivery Update Support",
+        "image": "/service-catalog/shipment-tracking-and-status-support.jpg"
+      },
+      {
+        "path": "/services/sop-documentation",
+        "title": "SOP Documentation",
+        "image": "/service-catalog/sop-documentation.jpg"
+      },
+      {
+        "path": "/services/workforce-reporting",
+        "title": "Workforce Reporting",
+        "image": "/refresh-20261113/service9.webp"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/philippines-staffing-recruitment",
+        "title": "Free Recruitment and Pre-Screened Candidate Shortlisting",
+        "image": "/service-catalog/philippines-staffing-recruitment.jpg"
+      }
+    ]
+  }
+]
