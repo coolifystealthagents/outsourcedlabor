@@ -1,0 +1,1153 @@
+{
+  "inventory-administration": {
+    "existing": true,
+    "title": "Stock Control & Warehouse Inventory Administration",
+    "group": "fulfillment",
+    "deliverable": "A SKU location log, count discrepancy report and stock-adjustment review queue.",
+    "example": "The same stock code appears in two bins at one site. Ask the warehouse to confirm the physical count and quarantine the duplicate record from transfer reporting.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an order or SKU reference, current status and a named fulfillment owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A SKU location log, count discrepancy report and stock-adjustment review queue.",
+    "workflow": [
+      {
+        "title": "Stock record accuracy and regular inventory checks",
+        "description": "Start with an order or SKU reference, current status and a named fulfillment owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Warehouse storage organization and SKU location mapping",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Cross-warehouse stock level monitoring",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A SKU location log, count discrepancy report and stock-adjustment review queue."
+      },
+      {
+        "title": "Additional handoff detail",
+        "description": "A cycle-count plan with reorder review, discrepancy evidence and inventory owner actions. During reorder review, supplier lead time changes for a low-stock SKU. Separate the proposed reorder adjustment from the existing threshold and request approval."
+      }
+    ],
+    "start": "Bring an order or SKU reference, current status and a named fulfillment owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A SKU location log, count discrepancy report and stock-adjustment review queue."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an order or SKU reference, current status and a named fulfillment owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/inventory-administration.jpg",
+    "alt": "Checking a discrepancy against a second source during Inventory Administration Support"
+  },
+  "order-operations": {
+    "existing": true,
+    "title": "Order Management & Fulfillment Operations Support",
+    "group": "fulfillment",
+    "deliverable": "An order worklist with fulfillment status, unresolved delays and an owner for each exception.",
+    "example": "A split order shows delivered overall even though a second carton missed dispatch. Record both tracking IDs and route the missing carton to the warehouse liaison before updating the customer.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an order or SKU reference, current status and a named fulfillment owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An order worklist with fulfillment status, unresolved delays and an owner for each exception.",
+    "workflow": [
+      {
+        "title": "Order processing and error reduction",
+        "description": "Start with an order or SKU reference, current status and a named fulfillment owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Coordination with fulfillment teams and logistics providers",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Order delay resolution and customer service handoffs",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An order worklist with fulfillment status, unresolved delays and an owner for each exception."
+      }
+    ],
+    "start": "Bring an order or SKU reference, current status and a named fulfillment owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An order worklist with fulfillment status, unresolved delays and an owner for each exception."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an order or SKU reference, current status and a named fulfillment owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/order-operations.jpg",
+    "alt": "An anonymous workstation between appointments during Order Operations Management"
+  },
+  "vendor-coordination": {
+    "existing": true,
+    "title": "Supplier & Vendor Coordination Support",
+    "group": "suppliers",
+    "deliverable": "A purchase-order and supplier log with confirmations, outstanding dates and proposed changes awaiting approval.",
+    "example": "A supplier offers a faster shipment using a changed case quantity. Record the revised terms side by side and ask the buyer to approve quantity and timing before replying.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an original invoice or purchase record and the designated reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A purchase-order and supplier log with confirmations, outstanding dates and proposed changes awaiting approval.",
+    "workflow": [
+      {
+        "title": "Purchase order tracking and shipment follow-up",
+        "description": "Start with an original invoice or purchase record and the designated reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Price, delivery-time and contract negotiation support",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Delay escalation and supplier communication protocols",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A purchase-order and supplier log with confirmations, outstanding dates and proposed changes awaiting approval."
+      }
+    ],
+    "start": "Bring an original invoice or purchase record and the designated reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A purchase-order and supplier log with confirmations, outstanding dates and proposed changes awaiting approval."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an original invoice or purchase record and the designated reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/vendor-coordination.jpg",
+    "alt": "Sorting completed and outstanding work during Vendor Coordination Services"
+  },
+  "logistics-exception-management": {
+    "existing": false,
+    "title": "Delivery Exception Management Services",
+    "group": "fulfillment",
+    "deliverable": "A logistics exception register with shipment references, next checks and escalation owners.",
+    "example": "A carrier misses a pickup window at a site with limited receiving hours. Confirm the new ETA and send the warehouse a documented exception instead of marking the shipment dispatched.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an order or SKU reference, current status and a named fulfillment owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A logistics exception register with shipment references, next checks and escalation owners.",
+    "workflow": [
+      {
+        "title": "Exception Categories",
+        "description": "Delays, Failed Deliveries, Damage, Routing Errors. Start with an order or SKU reference, current status and a named fulfillment owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Ownership & Escalation Paths",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Shared Status Reporting for Customers and Carriers",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A logistics exception register with shipment references, next checks and escalation owners."
+      }
+    ],
+    "start": "Bring an order or SKU reference, current status and a named fulfillment owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A logistics exception register with shipment references, next checks and escalation owners."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an order or SKU reference, current status and a named fulfillment owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/logistics-exception-management.jpg",
+    "alt": "Preparing the next day’s materials during Operations Dispatch Coordination"
+  },
+  "logistics-dispatch-outsourcing": {
+    "existing": false,
+    "title": "Outsourced Truck Dispatch Services",
+    "group": "fulfillment",
+    "deliverable": "A dispatch coverage plan with load assignments, shift handoffs and exception tracking.",
+    "example": "A driver reports a delay before an appointment. Verify the new estimate and hand off changes to the authorized dispatcher before rebooking.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an order or SKU reference, current status and a named fulfillment owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A dispatch coverage plan with load assignments, shift handoffs and exception tracking.",
+    "workflow": [
+      {
+        "title": "Dispatch Scope",
+        "description": "Truck, Owner-Operator, Intermodal & Drayage. Start with an order or SKU reference, current status and a named fulfillment owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Coverage Hours & Shift Model",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Empty-Mile and Delay Reduction KPIs",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A dispatch coverage plan with load assignments, shift handoffs and exception tracking."
+      }
+    ],
+    "start": "Bring an order or SKU reference, current status and a named fulfillment owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A dispatch coverage plan with load assignments, shift handoffs and exception tracking."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an order or SKU reference, current status and a named fulfillment owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/logistics-dispatch-outsourcing.jpg",
+    "alt": "A quiet moment immediately after the task during Logistics Support"
+  },
+  "shipment-tracking-and-status-support": {
+    "existing": false,
+    "title": "Shipment Tracking & Delivery Update Support",
+    "group": "fulfillment",
+    "deliverable": "A shipment status log with tracking IDs, last verified events and priority exceptions.",
+    "example": "A carrier scan stops updating after a terminal transfer. Keep the last confirmed event in the tracker and request clarification before reporting a delivery date.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an order or SKU reference, current status and a named fulfillment owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A shipment status log with tracking IDs, last verified events and priority exceptions.",
+    "workflow": [
+      {
+        "title": "Request Types Handled",
+        "description": "Tracking, Updates, Changes. Start with an order or SKU reference, current status and a named fulfillment owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "TMS Integration & Data Accuracy",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Volume Scaling and Staffing Model",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A shipment status log with tracking IDs, last verified events and priority exceptions."
+      }
+    ],
+    "start": "Bring an order or SKU reference, current status and a named fulfillment owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A shipment status log with tracking IDs, last verified events and priority exceptions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an order or SKU reference, current status and a named fulfillment owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/shipment-tracking-and-status-support.jpg",
+    "alt": "Finishing the last open item before leaving during Project Coordinator Virtual Assistant"
+  },
+  "logistics-order-processing-outsourcing": {
+    "existing": false,
+    "title": "Order Processing & Claims Back-Office Support",
+    "group": "fulfillment",
+    "deliverable": "A logistics order worklist containing verified references, booking status and unresolved validation.",
+    "example": "A recurring shipment arrives with a new destination code. Flag the changed code for the coordinator before entering it on the carrier paperwork.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an order or SKU reference, current status and a named fulfillment owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A logistics order worklist containing verified references, booking status and unresolved validation.",
+    "workflow": [
+      {
+        "title": "Order Processing Workflow",
+        "description": "Start with an order or SKU reference, current status and a named fulfillment owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Claims Handling Process",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "SLA-Based Standardized Workflows",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A logistics order worklist containing verified references, booking status and unresolved validation."
+      }
+    ],
+    "start": "Bring an order or SKU reference, current status and a named fulfillment owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A logistics order worklist containing verified references, booking status and unresolved validation."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an order or SKU reference, current status and a named fulfillment owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/logistics-order-processing-outsourcing.jpg",
+    "alt": "A field note or paper worklist being updated during Inventory Administration Support"
+  },
+  "freight-brokerage-back-office-support": {
+    "existing": false,
+    "title": "Freight Operations Support: Check Calls & Carrier Coordination",
+    "group": "fulfillment",
+    "deliverable": "A freight brokerage support queue with rate confirmation attachments and missing document alerts.",
+    "example": "A carrier invoice references a load number already paid. Gather both source records and send the potential duplicate to the broker’s payment owner.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an order or SKU reference, current status and a named fulfillment owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A freight brokerage support queue with rate confirmation attachments and missing document alerts.",
+    "workflow": [
+      {
+        "title": "Check Call & Appointment Scheduling",
+        "description": "Start with an order or SKU reference, current status and a named fulfillment owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Driver and Carrier Coordination",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Late-Load Exception Follow-Up",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A freight brokerage support queue with rate confirmation attachments and missing document alerts."
+      }
+    ],
+    "start": "Bring an order or SKU reference, current status and a named fulfillment owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A freight brokerage support queue with rate confirmation attachments and missing document alerts."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an order or SKU reference, current status and a named fulfillment owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/freight-brokerage-back-office-support.jpg",
+    "alt": "A practical bottleneck being resolved during Operations Dispatch Coordination"
+  },
+  "demand-forecasting-support": {
+    "existing": false,
+    "title": "Demand Forecasting & Stock Level Planning",
+    "group": "fulfillment",
+    "deliverable": "A forecast prep worksheet with demand history, input assumptions and exceptions for the planner.",
+    "example": "A promotion caused an unusual sales spike last quarter. Label it in the history and ask planning whether the event should enter the recurring demand baseline.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an order or SKU reference, current status and a named fulfillment owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A forecast prep worksheet with demand history, input assumptions and exceptions for the planner.",
+    "workflow": [
+      {
+        "title": "Sales velocity and seasonality analysis",
+        "description": "Start with an order or SKU reference, current status and a named fulfillment owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Reorder point and safety stock setting",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Overstock and stockout risk reporting",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A forecast prep worksheet with demand history, input assumptions and exceptions for the planner."
+      }
+    ],
+    "start": "Bring an order or SKU reference, current status and a named fulfillment owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A forecast prep worksheet with demand history, input assumptions and exceptions for the planner."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an order or SKU reference, current status and a named fulfillment owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/demand-forecasting-support.jpg",
+    "alt": "A brief question between two colleagues during Purchase Order Reconciliation"
+  },
+  "accounts-payable-outsourcing-philippines": {
+    "existing": false,
+    "title": "Outsourced Accounts Payable Processing & Vendor Invoice Verification",
+    "group": "suppliers",
+    "deliverable": "An invoice intake log, validation results and a ready-for-review accounts payable batch.",
+    "example": "A vendor bills the corporate office for stock received by a branch. Verify the receipt and route entity coding to AP before preparing posting data.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an original invoice or purchase record and the designated reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An invoice intake log, validation results and a ready-for-review accounts payable batch.",
+    "workflow": [
+      {
+        "title": "Invoice intake and verification workflow",
+        "description": "Start with an original invoice or purchase record and the designated reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Three-way match and approval routing",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Turnaround and accuracy reporting",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An invoice intake log, validation results and a ready-for-review accounts payable batch."
+      }
+    ],
+    "start": "Bring an original invoice or purchase record and the designated reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An invoice intake log, validation results and a ready-for-review accounts payable batch."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an original invoice or purchase record and the designated reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/accounts-payable-outsourcing-philippines.jpg",
+    "alt": "Receiving the first work item of a shift during Vendor Coordination Services"
+  },
+  "vendor-statement-reconciliation": {
+    "existing": false,
+    "title": "Vendor Statement Reconciliation & Discrepancy Resolution",
+    "group": "suppliers",
+    "deliverable": "A statement reconciliation with matched invoices, credits and outstanding vendor questions.",
+    "example": "A supplier lists a credit that is absent from the ledger. Preserve the statement line and request the support document for the AP owner.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an original invoice or purchase record and the designated reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A statement reconciliation with matched invoices, credits and outstanding vendor questions.",
+    "workflow": [
+      {
+        "title": "Monthly reconciliation procedure",
+        "description": "Start with an original invoice or purchase record and the designated reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Discrepancy escalation and vendor follow-up",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Reconciliation reporting format",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A statement reconciliation with matched invoices, credits and outstanding vendor questions."
+      }
+    ],
+    "start": "Bring an original invoice or purchase record and the designated reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A statement reconciliation with matched invoices, credits and outstanding vendor questions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an original invoice or purchase record and the designated reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/vendor-statement-reconciliation.jpg",
+    "alt": "Preparing an item for handoff during Vendor Statement Reconciliation"
+  },
+  "vendor-payment-scheduling": {
+    "existing": false,
+    "title": "Vendor Payment Preparation & Payment Terms Scheduling",
+    "group": "suppliers",
+    "deliverable": "A payment calendar with invoice status, agreed terms and a separated approval queue.",
+    "example": "A vendor requests priority payment before its contractual date. Record the reason and send it to cash management for approval.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an original invoice or purchase record and the designated reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A payment calendar with invoice status, agreed terms and a separated approval queue.",
+    "workflow": [
+      {
+        "title": "Payment run calendar",
+        "description": "Start with an original invoice or purchase record and the designated reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Approval and release controls",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Late-payment and early-discount tracking",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A payment calendar with invoice status, agreed terms and a separated approval queue."
+      }
+    ],
+    "start": "Bring an original invoice or purchase record and the designated reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A payment calendar with invoice status, agreed terms and a separated approval queue."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an original invoice or purchase record and the designated reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/vendor-payment-scheduling.jpg",
+    "alt": "A practical bottleneck being resolved during Payment Run Preparation"
+  },
+  "month-end-ap-close-support": {
+    "existing": false,
+    "title": "Month-End Closing Support for Accounts Payable",
+    "group": "suppliers",
+    "deliverable": "A month-end AP evidence pack with cutoff exceptions, missing invoices and open adjustments.",
+    "example": "A receipt posts near close without its invoice. Flag the receiving date and ask finance whether the purchase requires an accrual.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an original invoice or purchase record and the designated reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A month-end AP evidence pack with cutoff exceptions, missing invoices and open adjustments.",
+    "workflow": [
+      {
+        "title": "Month-end AP checklist",
+        "description": "Start with an original invoice or purchase record and the designated reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Accruals and cutoff review",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Close timeline and handoff to accountant",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A month-end AP evidence pack with cutoff exceptions, missing invoices and open adjustments."
+      }
+    ],
+    "start": "Bring an original invoice or purchase record and the designated reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A month-end AP evidence pack with cutoff exceptions, missing invoices and open adjustments."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an original invoice or purchase record and the designated reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/month-end-ap-close-support.jpg",
+    "alt": "Following up on one missing piece during Workforce Scheduling Services"
+  },
+  "customer-database-updating": {
+    "existing": false,
+    "title": "Customer Database Maintenance from Call Information",
+    "group": "data",
+    "deliverable": "A customer change log with original record IDs, field checks and uncertain matches.",
+    "example": "Two records share the same telephone number but have different addresses. Keep them separate and send the suggested match to the CRM owner.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A customer change log with original record IDs, field checks and uncertain matches.",
+    "workflow": [
+      {
+        "title": "Call information capture process",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Customer database accuracy and record maintenance",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Impact on future customer interactions",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A customer change log with original record IDs, field checks and uncertain matches."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A customer change log with original record IDs, field checks and uncertain matches."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/customer-database-updating.jpg",
+    "alt": "The person responsible taking a call during Procurement Follow-Up Services"
+  },
+  "sales-list-cleaning-and-suppression": {
+    "existing": false,
+    "title": "CRM List Cleanup and Suppression",
+    "group": "data",
+    "deliverable": "A cleaned list with duplicate flags, suppression results and a log of permitted sources.",
+    "example": "A newly imported company contact is on an opt-out list. Keep the opt-out in the approved system and remove the record from the outreach export.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A cleaned list with duplicate flags, suppression results and a log of permitted sources.",
+    "workflow": [
+      {
+        "title": "Disqualifier rules",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Suppression workflow",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Clean data before outbound tooling",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A cleaned list with duplicate flags, suppression results and a log of permitted sources."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A cleaned list with duplicate flags, suppression results and a log of permitted sources."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/sales-list-cleaning-and-suppression.jpg",
+    "alt": "A colleague explaining one small detail during Duplicate Invoice Review"
+  },
+  "b2b-account-research": {
+    "existing": false,
+    "title": "Market and Account Research Support",
+    "group": "data",
+    "deliverable": "An account research brief with verified company details, dated sources and unanswered questions.",
+    "example": "Two sources disagree about which subsidiary owns a service line. Reference both and withhold the inferred parent relationship pending review.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An account research brief with verified company details, dated sources and unanswered questions.",
+    "workflow": [
+      {
+        "title": "Research scope and deliverables",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Ideal customer definition process",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Data quality standards",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An account research brief with verified company details, dated sources and unanswered questions."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An account research brief with verified company details, dated sources and unanswered questions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/b2b-account-research.jpg",
+    "alt": "A brief question between two colleagues during CRM Data Stewardship"
+  },
+  "buying-signal-monitoring": {
+    "existing": false,
+    "title": "Buying-Signal Monitoring Service",
+    "group": "data",
+    "deliverable": "A signal register with event dates, links and accountable reviewers for lead context.",
+    "example": "An announcement is syndicated months after its original publication. Keep the primary event date so reps avoid treating the repost as a new signal.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A signal register with event dates, links and accountable reviewers for lead context.",
+    "workflow": [
+      {
+        "title": "Trigger definition",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Monitoring workflow",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Delivery format and cadence",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A signal register with event dates, links and accountable reviewers for lead context."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A signal register with event dates, links and accountable reviewers for lead context."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/buying-signal-monitoring.jpg",
+    "alt": "A check before sending something out during SOP Documentation Support"
+  },
+  "account-mapping-service": {
+    "existing": false,
+    "title": "Account Maps for Larger Opportunities",
+    "group": "data",
+    "deliverable": "An account map supported by public role sources and a list of relationships requiring confirmation.",
+    "example": "A public directory uses a former job title. Keep the source date and mark the contact’s current responsibility unconfirmed.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An account map supported by public role sources and a list of relationships requiring confirmation.",
+    "workflow": [
+      {
+        "title": "Account map scope",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Target roles and stakeholders covered",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Tools and data ownership",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An account map supported by public role sources and a list of relationships requiring confirmation."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An account map supported by public role sources and a list of relationships requiring confirmation."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/account-mapping-service.jpg",
+    "alt": "Someone retrieving an item from its normal storage during Workforce Scheduling Services"
+  },
+  "outbound-response-tracking": {
+    "existing": false,
+    "title": "Response Pattern Tracking by Segment",
+    "group": "data",
+    "deliverable": "A response log with channel, disposition, next action and suppression updates.",
+    "example": "A prospect replies with a referral and an unsubscribe request. Preserve the original preference and give any new contact to the campaign owner for lawful review.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A response log with channel, disposition, next action and suppression updates.",
+    "workflow": [
+      {
+        "title": "Segment definitions",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Tracking and reporting method",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Follow-up continuity with the same assistant",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A response log with channel, disposition, next action and suppression updates."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A response log with channel, disposition, next action and suppression updates."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outbound-response-tracking.jpg",
+    "alt": "Preparing the next day’s materials during Expense Report Review"
+  },
+  "lead-research-virtual-assistant": {
+    "existing": false,
+    "title": "Lead Research Virtual Assistant Services",
+    "group": "data",
+    "deliverable": "A lead research handoff with qualification facts, source references and review flags.",
+    "example": "A company profile points to a different operating geography than the directory. Keep both sources visible for the owner to approve eligibility.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A lead research handoff with qualification facts, source references and review flags.",
+    "workflow": [
+      {
+        "title": "What your assistant handles",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Who this is for",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "How matching and onboarding works",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A lead research handoff with qualification facts, source references and review flags."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A lead research handoff with qualification facts, source references and review flags."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/lead-research-virtual-assistant.jpg",
+    "alt": "Preparing an item for handoff during Quality Audit Support"
+  },
+  "project-manager-outsourcing": {
+    "existing": false,
+    "title": "Remote Project Coordination and Operations Follow-Up Support",
+    "group": "operations",
+    "deliverable": "A project brief with owners, milestones, dependencies and a dated risks-and-decisions log.",
+    "example": "A vendor delay changes the order of two milestones. Surface the dependency and ask the sponsor to approve an updated critical path.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with a representative task, the authoritative system and escalation rules. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A project brief with owners, milestones, dependencies and a dated risks-and-decisions log.",
+    "workflow": [
+      {
+        "title": "Task and Deadline Tracking Administration",
+        "description": "Start with a representative task, the authoritative system and escalation rules. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Vendor and Stakeholder Coordination",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "SOP and Process Documentation Support",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A project brief with owners, milestones, dependencies and a dated risks-and-decisions log."
+      }
+    ],
+    "start": "Bring a representative task, the authoritative system and escalation rules. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A project brief with owners, milestones, dependencies and a dated risks-and-decisions log."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a representative task, the authoritative system and escalation rules. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/project-manager-outsourcing.jpg",
+    "alt": "Looking up a reference before making a decision during Procurement Follow-Up Services"
+  },
+  "philippines-staffing-recruitment": {
+    "existing": false,
+    "title": "Free Recruitment and Pre-Screened Candidate Shortlisting",
+    "group": "operations",
+    "deliverable": "A recruitment coordination plan with position criteria, scheduling and candidate progress.",
+    "example": "A candidate requests a different shift pattern from the published role. Document the request and let the employer decide whether alternative coverage works.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with a representative task, the authoritative system and escalation rules. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A recruitment coordination plan with position criteria, scheduling and candidate progress.",
+    "workflow": [
+      {
+        "title": "Brief and discovery call",
+        "description": "Start with a representative task, the authoritative system and escalation rules. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Pre-screened resume review",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Video interviews with account manager",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A recruitment coordination plan with position criteria, scheduling and candidate progress."
+      }
+    ],
+    "start": "Bring a representative task, the authoritative system and escalation rules. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A recruitment coordination plan with position criteria, scheduling and candidate progress."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a representative task, the authoritative system and escalation rules. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/philippines-staffing-recruitment.jpg",
+    "alt": "An anonymous workstation between appointments during Recruitment Scheduling"
+  },
+  "sop-documentation": {
+    "existing": true,
+    "title": "SOP Documentation Support Through Outsourced Filipino Staff",
+    "group": "operations",
+    "deliverable": "A versioned workflow map, reference checklist and reviewed SOP tied to the working process.",
+    "example": "A walkthrough reveals that the warehouse uses a spreadsheet when the carrier portal is unavailable. Document the fallback and ask operations to approve when it can be used.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with a representative task, the authoritative system and escalation rules. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A versioned workflow map, reference checklist and reviewed SOP tied to the working process.",
+    "workflow": [
+      {
+        "title": "Process Mapping and Written SOP Drafting",
+        "description": "Start with a representative task, the authoritative system and escalation rules. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Checklist and Training Material Production",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Documentation Review Cycles and Version Control",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A versioned workflow map, reference checklist and reviewed SOP tied to the working process."
+      }
+    ],
+    "start": "Bring a representative task, the authoritative system and escalation rules. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A versioned workflow map, reference checklist and reviewed SOP tied to the working process."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a representative task, the authoritative system and escalation rules. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/sop-documentation.jpg",
+    "alt": "One person reviewing a routine correction during SOP Documentation Support"
+  },
+  "quality-audit-support": {
+    "existing": true,
+    "title": "Audit Preparation Support for Operations Teams",
+    "group": "operations",
+    "deliverable": "A cross-referenced evidence index, auditor request log and gap list for the control owner.",
+    "example": "A sample work order has a timestamp but no reviewer. Mark the approval evidence as missing, preserve the original record and ask the control owner for the source.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with a representative task, the authoritative system and escalation rules. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A cross-referenced evidence index, auditor request log and gap list for the control owner.",
+    "workflow": [
+      {
+        "title": "Document and evidence collection",
+        "description": "Start with a representative task, the authoritative system and escalation rules. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "SOP and records readiness review",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Auditor request tracking and follow-up",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A cross-referenced evidence index, auditor request log and gap list for the control owner."
+      }
+    ],
+    "start": "Bring a representative task, the authoritative system and escalation rules. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A cross-referenced evidence index, auditor request log and gap list for the control owner."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a representative task, the authoritative system and escalation rules. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/quality-audit-support.jpg",
+    "alt": "An informal walk-through in the working space during Quality Audit Support"
+  },
+  "remote-procurement-spend-analysis-philippines": {
+    "existing": false,
+    "title": "Remote Procurement Spend Analysis and Reporting Support",
+    "group": "suppliers",
+    "deliverable": "A categorized procurement spend file with source references and reviewable classification exceptions.",
+    "example": "Vendor names differ across purchasing and ledger exports. Map suggested matches and flag the grouping for the procurement owner before aggregating.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an original invoice or purchase record and the designated reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A categorized procurement spend file with source references and reviewable classification exceptions.",
+    "workflow": [
+      {
+        "title": "Spend Data Collection and Categorization",
+        "description": "Start with an original invoice or purchase record and the designated reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Analyst Staffing Options and Hours",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Reporting Deliverables and Review Cadence",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A categorized procurement spend file with source references and reviewable classification exceptions."
+      }
+    ],
+    "start": "Bring an original invoice or purchase record and the designated reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A categorized procurement spend file with source references and reviewable classification exceptions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an original invoice or purchase record and the designated reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/remote-procurement-spend-analysis-philippines.jpg",
+    "alt": "A colleague explaining one small detail during Operations Manager Virtual Assistant"
+  },
+  "outsourced-customer-escalation-management-philippines": {
+    "existing": false,
+    "title": "Customer Escalation Management Staffing in the Philippines",
+    "group": "operations",
+    "deliverable": "A customer escalation queue with contact history, recommended routing and response ownership.",
+    "example": "A service complaint mentions a potential chargeback. Keep all previous replies linked and route it to the authorized refund or dispute owner.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with a representative task, the authoritative system and escalation rules. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A customer escalation queue with contact history, recommended routing and response ownership.",
+    "workflow": [
+      {
+        "title": "Escalation specialist and tier-2 support staffing",
+        "description": "Start with a representative task, the authoritative system and escalation rules. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Escalation workflow and handoff SOP documentation",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "CRM case tracking and escalation data stewardship",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A customer escalation queue with contact history, recommended routing and response ownership."
+      }
+    ],
+    "start": "Bring a representative task, the authoritative system and escalation rules. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A customer escalation queue with contact history, recommended routing and response ownership."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a representative task, the authoritative system and escalation rules. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-customer-escalation-management-philippines.jpg",
+    "alt": "A detail of the actual tools in use during Workforce Reporting Services"
+  },
+  "remote-product-data-entry-services-philippines": {
+    "existing": false,
+    "title": "Remote Product Data Entry & Catalog Updates from Filipino Specialists",
+    "group": "data",
+    "deliverable": "A product import file with source references, required fields and validation flags.",
+    "example": "A vendor feed changes the unit of measure for one product type. Hold the affected rows for catalog approval instead of mixing package and piece counts.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A product import file with source references, required fields and validation flags.",
+    "workflow": [
+      {
+        "title": "Product Catalog & Specification Updates",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Data Accuracy & Quality Checks",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Staffing & Onboarding Plans",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A product import file with source references, required fields and validation flags."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A product import file with source references, required fields and validation flags."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/remote-product-data-entry-services-philippines.jpg",
+    "alt": "A quiet moment immediately after the task during CRM Data Stewardship"
+  },
+  "remote-customer-feedback-analysis-philippines": {
+    "existing": false,
+    "title": "Customer Feedback Analysis & Reporting Support from Filipino Analysts",
+    "group": "data",
+    "deliverable": "A categorized feedback summary with frequency by issue and representative approved redacted examples.",
+    "example": "A recurring return reason disappears after a reporting label changes. Normalize the historical and new labels before reporting a trend.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A categorized feedback summary with frequency by issue and representative approved redacted examples.",
+    "workflow": [
+      {
+        "title": "Feedback Collection & Categorization",
+        "description": "consolidating survey, ticket, and review data into tagged, consistent datasets. Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Insight Analysis & Trend Reporting",
+        "description": "identifying recurring themes, sentiment shifts, and issue frequency across periods. Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Reporting Cadence & Handoff",
+        "description": "weekly or monthly summaries with agreed formats and escalation notes for your team. Deliver the reviewed work alongside a list of unresolved items and owners. A categorized feedback summary with frequency by issue and representative approved redacted examples."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A categorized feedback summary with frequency by issue and representative approved redacted examples."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/remote-customer-feedback-analysis-philippines.jpg",
+    "alt": "Someone retrieving an item from its normal storage during Payment Run Preparation"
+  },
+  "outsourced-bookkeeping-services": {
+    "existing": false,
+    "title": "Offshore Bookkeeping Support Team",
+    "group": "suppliers",
+    "deliverable": "A transaction prep worklist, source links and a reconciliation difference log for review.",
+    "example": "A supplier card statement contains one purchase with no receipt. Retain the transaction reference and route documentation collection before coding.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an original invoice or purchase record and the designated reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A transaction prep worklist, source links and a reconciliation difference log for review.",
+    "workflow": [
+      {
+        "title": "Month-end close tasks",
+        "description": "Start with an original invoice or purchase record and the designated reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Ledger and transaction coding",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Accounting software handoff",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A transaction prep worklist, source links and a reconciliation difference log for review."
+      }
+    ],
+    "start": "Bring an original invoice or purchase record and the designated reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A transaction prep worklist, source links and a reconciliation difference log for review."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an original invoice or purchase record and the designated reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-bookkeeping-services.jpg",
+    "alt": "A field note or paper worklist being updated during Purchase Order Reconciliation"
+  },
+  "payroll-reporting-services": {
+    "existing": false,
+    "title": "Payroll Reporting and Compliance Reports",
+    "group": "suppliers",
+    "deliverable": "A pay-cycle reporting pack with labor totals, source run IDs and unresolved period changes.",
+    "example": "A corrected payroll register replaces the original after review. Reference both versions and document the net difference before issuing a revised report.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with an original invoice or purchase record and the designated reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A pay-cycle reporting pack with labor totals, source run IDs and unresolved period changes.",
+    "workflow": [
+      {
+        "title": "Custom and ad-hoc reports",
+        "description": "Start with an original invoice or purchase record and the designated reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "ACA reporting",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Incident tracking and trend analysis",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A pay-cycle reporting pack with labor totals, source run IDs and unresolved period changes."
+      }
+    ],
+    "start": "Bring an original invoice or purchase record and the designated reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A pay-cycle reporting pack with labor totals, source run IDs and unresolved period changes."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an original invoice or purchase record and the designated reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/payroll-reporting-services.jpg",
+    "alt": "A colleague explaining one small detail during Workforce Reporting Services"
+  },
+  "client-success-administrator": {
+    "existing": false,
+    "title": "Client Success Administrator Staffing",
+    "group": "operations",
+    "deliverable": "A client adoption worklist with meeting follow-ups, open risks and accountable owners.",
+    "example": "A client misses the first agreed milestone because their access is incomplete. Log the dependency and send the next action to the client owner.",
+    "owner": "Your operations owner controls purchasing, inventory adjustments, release decisions and supplier commitments. The team records evidence and routes decisions to the appropriate owner.",
+    "intro": "Start with a representative task, the authoritative system and escalation rules. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A client adoption worklist with meeting follow-ups, open risks and accountable owners.",
+    "workflow": [
+      {
+        "title": "Role responsibilities and relationship management",
+        "description": "Start with a representative task, the authoritative system and escalation rules. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Aligning company offerings with client goals",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Required strategic relationship-building skills",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A client adoption worklist with meeting follow-ups, open risks and accountable owners."
+      }
+    ],
+    "start": "Bring a representative task, the authoritative system and escalation rules. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A client adoption worklist with meeting follow-ups, open risks and accountable owners."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a representative task, the authoritative system and escalation rules. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/client-success-administrator.jpg",
+    "alt": "Finishing the last open item before leaving during Order Operations Management"
+  }
+}
