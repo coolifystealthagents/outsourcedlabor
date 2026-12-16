@@ -1,0 +1,218 @@
+{
+  "account-mapping-service": {
+    "scenario": "The sales list treats two subsidiaries as independent accounts while CRM shows one parent.",
+    "evidence": "Company domains, CRM relationships, and source dates",
+    "check": "Confirm the account hierarchy before assigning ownership",
+    "owner": "CRM owner"
+  },
+  "accounts-payable-outsourcing-philippines": {
+    "scenario": "A supplier invoice includes freight that the purchase order does not list.",
+    "evidence": "Invoice line, purchase order, and receiving record",
+    "check": "Resolve the disputed charge before payment routing",
+    "owner": "AP reviewer"
+  },
+  "b2b-account-research": {
+    "scenario": "Two sources disagree on a prospect’s operating region.",
+    "evidence": "Dated company sources, territory rule, and affected account",
+    "check": "Confirm the segment before the record is handed to sales",
+    "owner": "Research lead"
+  },
+  "buying-signal-monitoring": {
+    "scenario": "A company announcement is repeated across several sources after its original release.",
+    "evidence": "Original announcement date, matching references, and campaign relevance",
+    "check": "Check whether the event falls within the current monitoring window",
+    "owner": "Sales operations lead"
+  },
+  "client-success-administrator": {
+    "scenario": "A customer completes onboarding but asks about a pending access step.",
+    "evidence": "Milestone record, access request, and next contact date",
+    "check": "Confirm ownership of the remaining action before closing onboarding",
+    "owner": "Account owner"
+  },
+  "crm-data-stewardship": {
+    "scenario": "A bulk import produces two records for the same contact with different owners.",
+    "evidence": "Import batch, linked activities, and existing owner fields",
+    "check": "Approve the corrected ownership and record relationship",
+    "owner": "CRM steward"
+  },
+  "customer-database-updating": {
+    "scenario": "A returned email accompanies a new billing address from an approved source.",
+    "evidence": "Contact ID, dated source, and fields proposed for update",
+    "check": "Confirm which fields may change and retain the prior values",
+    "owner": "Customer data owner"
+  },
+  "demand-forecasting-support": {
+    "scenario": "One week of unusually high order volume follows a promotion.",
+    "evidence": "Order history, promotion dates, and baseline assumptions",
+    "check": "Decide whether the promotion is treated as an exception",
+    "owner": "Planning lead"
+  },
+  "freight-brokerage-back-office-support": {
+    "scenario": "A carrier sends a pickup confirmation without the expected shipment reference.",
+    "evidence": "Carrier message, load ID, and broker’s accepted reference",
+    "check": "Tie the confirmation to a single load before updating the queue",
+    "owner": "Broker operations lead"
+  },
+  "inventory-administration": {
+    "scenario": "A counted quantity differs from the figure in the stock system.",
+    "evidence": "Item location, count time, and stock-movement record",
+    "check": "Resolve the timing or quantity difference before making an adjustment",
+    "owner": "Inventory owner"
+  },
+  "lead-research-virtual-assistant": {
+    "scenario": "A valid account has a contact whose role changed recently.",
+    "evidence": "Current company evidence, contact source date, and target role",
+    "check": "Confirm the candidate contact before submitting the research list",
+    "owner": "Sales research owner"
+  },
+  "logistics-dispatch-outsourcing": {
+    "scenario": "A carrier proposes a different pickup window after dispatch.",
+    "evidence": "Load ID, carrier confirmation, and affected delivery appointment",
+    "check": "Approve the schedule change and identify who notifies the customer",
+    "owner": "Dispatch lead"
+  },
+  "logistics-exception-management": {
+    "scenario": "A shipment has a departed status but its transfer scan is missing.",
+    "evidence": "Carrier event history, affected order, and update deadline",
+    "check": "Name the exception owner and confirm the next carrier check",
+    "owner": "Logistics manager"
+  },
+  "logistics-order-processing-outsourcing": {
+    "scenario": "An order arrives without a confirmed ship-to record.",
+    "evidence": "Order ID, intake record, and authorized address confirmation",
+    "check": "Resolve the destination before releasing the order for processing",
+    "owner": "Order owner"
+  },
+  "month-end-ap-close-support": {
+    "scenario": "An invoice for a prior period reaches the inbox after the AP cutoff.",
+    "evidence": "Invoice and service dates, receipt, and close checklist reference",
+    "check": "Decide the period treatment and document the reviewer’s rationale",
+    "owner": "Finance owner"
+  },
+  "operations-dispatch": {
+    "scenario": "An urgent work order competes with an already committed service slot.",
+    "evidence": "Priority reason, current schedule, and accountable supervisor",
+    "check": "Approve any reprioritization before dispatch changes",
+    "owner": "Operations lead"
+  },
+  "order-operations": {
+    "scenario": "A customer asks to split an order while part of it has already shipped.",
+    "evidence": "Order lines, shipment status, and requested split",
+    "check": "Confirm which lines can change without duplicating fulfillment",
+    "owner": "Order operations owner"
+  },
+  "outbound-response-tracking": {
+    "scenario": "A prospect replies through a second channel after asking for fewer messages.",
+    "evidence": "Response reference, existing sequence, and suppression status",
+    "check": "Apply the approved contact rule before subsequent outreach",
+    "owner": "Campaign owner"
+  },
+  "outsourced-bookkeeping-services": {
+    "scenario": "A bank charge arrives with no supporting receipt.",
+    "evidence": "Transaction reference, request history, and open classification",
+    "check": "Confirm evidence and ledger treatment before closing the item",
+    "owner": "Bookkeeping reviewer"
+  },
+  "outsourced-customer-escalation-management-philippines": {
+    "scenario": "A customer contacts a new queue about an unresolved complaint.",
+    "evidence": "Original case, earlier promise, and fresh contact event",
+    "check": "Assign one update owner while the issue remains in review",
+    "owner": "Service escalation lead"
+  },
+  "payroll-reporting-services": {
+    "scenario": "A corrected pay register changes totals already forwarded to accounting.",
+    "evidence": "Prior and current report versions, affected period, and changed totals",
+    "check": "Approve the revised distribution and note superseded figures",
+    "owner": "Payroll reporting owner"
+  },
+  "philippines-staffing-recruitment": {
+    "scenario": "A vacancy’s schedule changes after several interviews have been booked.",
+    "evidence": "Current role brief, updated hours, and affected candidates",
+    "check": "Confirm the approved candidate message and revised interview plan",
+    "owner": "Recruitment owner"
+  },
+  "procurement-follow-up": {
+    "scenario": "A supplier gives a revised ship date after confirming the original order.",
+    "evidence": "Order number, supplier acknowledgment, and affected downstream date",
+    "check": "Decide whether the revised schedule is acceptable",
+    "owner": "Buyer"
+  },
+  "project-manager-outsourcing": {
+    "scenario": "A proposed scope change affects a milestone that already has an owner.",
+    "evidence": "Baseline milestone, proposed change, and dependent tasks",
+    "check": "Approve the change before publishing a replacement schedule",
+    "owner": "Project sponsor"
+  },
+  "quality-audit-support": {
+    "scenario": "A review sample contains several errors caused by one old instruction.",
+    "evidence": "Sample IDs, instruction version, and affected rule",
+    "check": "Agree whether the defect belongs to training or the process",
+    "owner": "Quality owner"
+  },
+  "remote-customer-feedback-analysis-philippines": {
+    "scenario": "One repeated feedback theme can be traced to a single account.",
+    "evidence": "Eligible response count, coding rule, and account weighting context",
+    "check": "Review the summary for overrepresentation before sharing it",
+    "owner": "Feedback lead"
+  },
+  "remote-procurement-spend-analysis-philippines": {
+    "scenario": "One supplier appears under different names across invoice exports.",
+    "evidence": "Supplier identifiers, source periods, and proposed grouping",
+    "check": "Approve the supplier grouping before comparing spend",
+    "owner": "Procurement analyst"
+  },
+  "remote-product-data-entry-services-philippines": {
+    "scenario": "The upload batch mixes inches and centimeters in the same attribute.",
+    "evidence": "Product IDs, source units, and destination validation rules",
+    "check": "Confirm conversions on a review sample before import",
+    "owner": "Catalog owner"
+  },
+  "sales-list-cleaning-and-suppression": {
+    "scenario": "The same contact appears in a new lead file and a suppression list.",
+    "evidence": "Dated list sources, matching rule, and exclusion reason",
+    "check": "Confirm that the exclusion is retained in the export",
+    "owner": "List owner"
+  },
+  "shipment-tracking-and-status-support": {
+    "scenario": "Tracking shows movement without establishing that the order reached its destination.",
+    "evidence": "Tracking ID, latest observed scan, and customer follow-up window",
+    "check": "Confirm the next status check before promising a delivery outcome",
+    "owner": "Shipping operations lead"
+  },
+  "sop-documentation": {
+    "scenario": "A walkthrough omits the step used when a required file is unavailable.",
+    "evidence": "Current draft, real example, and escalation contact",
+    "check": "Review the exception path before approving the procedure",
+    "owner": "Process owner"
+  },
+  "vendor-coordination": {
+    "scenario": "A vendor offers partial fulfillment before the balance is available.",
+    "evidence": "Accepted order, available quantity, and proposed dates",
+    "check": "Approve whether to accept the partial delivery",
+    "owner": "Purchasing owner"
+  },
+  "vendor-payment-scheduling": {
+    "scenario": "A vendor requests a new payment destination just before the batch cutoff.",
+    "evidence": "Invoice IDs, verification status, and held amount",
+    "check": "Resolve the payee review before returning the item to the schedule",
+    "owner": "Authorized payment reviewer"
+  },
+  "vendor-statement-reconciliation": {
+    "scenario": "The supplier statement shows an adjustment that the ledger lacks.",
+    "evidence": "Statement line, original invoice, and supporting adjustment reference",
+    "check": "Confirm the variance and how it should be cleared",
+    "owner": "AP reconciliation owner"
+  },
+  "workforce-reporting": {
+    "scenario": "The report mixes scheduled hours with hours already worked.",
+    "evidence": "Roster window, time export, and status definitions",
+    "check": "Separate planned capacity and actual hours in the approved release",
+    "owner": "Workforce reporting lead"
+  },
+  "workforce-scheduling": {
+    "scenario": "A staff absence leaves a skill-specific gap on a published shift.",
+    "evidence": "Coverage roster, needed skill, and approved backup options",
+    "check": "Confirm replacement coverage before circulating the change",
+    "owner": "Scheduling manager"
+  }
+}

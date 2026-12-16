@@ -11,6 +11,6 @@ export async function generateMetadata({params}:{params:Promise<{slug:string}>})
 export default async function Page({params}:{params:Promise<{slug:string}>}){const {slug}=await params;
   const brief = serviceBriefs[slug];
   if (brief && !brief.existing) {
-    return <><Header /><main id="main-content"><NewPublishedService service={brief} /></main><Footer /></>;
+    return <><Header /><main id="main-content"><NewPublishedService service={brief} slug={slug} /></main><Footer /></>;
   }
 const s=d.services.find(x=>x.slug===slug);if(!s)notFound();return <><Header/><main id="main-content"><ServiceDetail content={s} heroPhoto={brief}/><MappedServiceBrief slug={slug} /></main><Footer/></>}
