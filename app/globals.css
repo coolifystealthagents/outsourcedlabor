@@ -128,3 +128,7 @@ html{scroll-padding-top:88px}body{overflow-x:clip}.menu-open{overflow:hidden}.fl
 
 /* Contrast for editorial labels, controls and section headings */
 html:root:has(link[rel="canonical"][href*="/blog/"]) body main > section.final-cta > a.btn.primary{color:#1a1a1a!important}
+
+/* Leave the description available to screen readers. */
+html:root:has(link[rel="canonical"][href$="outsourcedlabor.com/blog"]) body main figure.lx-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="outsourcedlabor.com/research"]) body main figure.lx-photo > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)){position:absolute!important;inset:auto!important;width:1px!important;height:1px!important;min-height:0!important;min-width:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important;box-shadow:none!important;pointer-events:none!important}
