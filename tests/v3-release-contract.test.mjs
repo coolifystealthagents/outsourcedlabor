@@ -16,16 +16,20 @@ test('Stealth Agents parent branding is global',()=>{
   assert.match(s,/Header/); assert.match(s,/Footer/);
 });
 
-test('contact experience has the approved ten reviews and team plate',()=>{
-  const reviews=read('app/booking-components.tsx');
-  const names=['Chad Sublet','Erika Giron','Alex Behrens','Aisha Wonderfull','Owen Hone','Sarah Jacoby','Martine Cadet','Rich Cochran','George Assi','Kevin Carabajal'];
-  for(const name of names) assert.match(reviews,new RegExp(name));
-  assert.equal((reviews.match(/name: '/g)||[]).length,10);
-  assert.match(read('app/globals.css'),/prefers-reduced-motion/);
+test('contact experience renders the current approved reviews and team plate',()=>{
+  const reviews=JSON.parse(read('app/refresh-reviews.json'));
+  assert.deepEqual(reviews.map(review=>review.name),['Chad Sublet','Alex Behrens','Martine Cadet','Lee Maasen']);
+  assert.ok(reviews.every(review=>review.quote.trim()));
   const contact=read('app/contact-us/page.tsx');
-  assert.ok(contact.indexOf('styles.team')>contact.indexOf('</section>'));
-  assert.match(contact,/Official team, Bacolod/);
-  assert.match(contact,/stealth-agents-team-bacolod\.jpg/);
+  assert.match(contact,/<ContactExperience><StandardContactForm endpoint="\/api\/contact" encoding="form"/);
+  const shared=read('app/inner-pages.tsx');
+  assert.match(shared,/import reviews from ['"]\.\/refresh-reviews\.json['"]/);
+  assert.match(shared,/<\/section><Team\/><InnerReviews\/>/);
+  assert.match(shared,/\/refresh-20261113\/bacolod-team\.png/);
+  assert.match(shared,/The StealthAgents team together in Bacolod/);
+  assert.match(shared,/aria-hidden=\{i>=reviews.length\?true:undefined\}/);
+  assert.match(read('app/inner-pages.css'),/prefers-reduced-motion:reduce.*\.ip-review-track\{animation:none/);
+  assert.ok(fs.statSync(path.join(process.cwd(),'public/refresh-20261113/bacolod-team.png')).size>0);
 });
 
 test('all services have page-specific operational depth',()=>{
@@ -71,9 +75,17 @@ test('conversion routes, canonical redirects, and security headers are configure
   for(const term of ['x-forwarded-proto','www.outsourcedlabor.com','Strict-Transport-Security','Content-Security-Policy','X-Frame-Options']) assert.match(config,new RegExp(term));
 });
 
-test('contact API protections remain present',()=>{
-  const s=read('app/api/contact/route.ts');
-  for(const term of ['64_000','honeypot','limited','origin','content-type','MATTERMOST','email']) assert.match(s,new RegExp(term,'i'));
+test('contact API protections and accepted-only ACR delivery remain present',()=>{
+  const route=read('app/api/contact/route.ts');
+  for(const term of ['64_000','honeypot','limited','origin','content-type','EMAIL_RE']) assert.match(route,new RegExp(term,'i'));
+  assert.match(route,/limited\(`ip:.*10\)/);
+  assert.match(route,/limited\(`email:.*3\)/);
+  const form=read('app/contact-us/StandardContactForm.tsx');
+  assert.match(form,/data-acr-managed="react"/);
+  assert.match(form,/if \(!response\.ok\) throw new Error\([^\n]+\);\s*submitAcrLead\(payload, "contact-form"\)/);
+  assert.equal((form.match(/submitAcrLead\(payload,/g)||[]).length,1);
+  assert.match(read('app/acr-submit.ts'),/tracker\.trackLead\(/);
+  assert.match(read('app/acr-client.tsx'),/form\.dataset\.acrManaged === 'react'\) return/);
 });
 
 test('required first-party brand assets exist',()=>{

@@ -2,17 +2,16 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
 
-const data = fs.readFileSync('app/data.ts', 'utf8');
+import { blogPosts, blogDetails } from '../app/data.ts';
 const page = fs.readFileSync('app/blog/[slug]/page.tsx', 'utf8');
-const start = data.indexOf('"outsourced-labor-planning": {');
-const end = data.indexOf('\n  }\n} as const;', start);
 
 test('outsourced labor planning owns its vendor coordination handoff', () => {
-  assert.ok(start >= 0 && end > start, 'planning record boundaries must resolve');
-  const record = data.slice(start, end);
-  assert.match(record, /updated: "2026-09-04"/);
-  assert.match(record, /href: "\/services\/vendor-coordination"/);
-  assert.match(record, /label: "vendor coordination support"/);
+  assert.ok(blogPosts.some(post => post.slug === 'outsourced-labor-planning'));
+  const record = blogDetails['outsourced-labor-planning'];
+  assert.equal(record.updated, '2026-09-04');
+  assert.equal(record.serviceHandoff.href, '/services/vendor-coordination');
+  assert.equal(record.serviceHandoff.label, 'vendor coordination support');
+  assert.ok(record.serviceHandoff.copy.includes('escalation rules'));
 });
 
 test('blog renderer accepts a data-owned service handoff', () => {

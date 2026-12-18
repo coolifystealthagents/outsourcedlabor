@@ -1,28 +1,21 @@
+import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { researchPosts } from '../app/fleet-content.ts';
 
-const record = fs.readFileSync('app/research/oct2-research-records.ts', 'utf8');
+// The historical QA sample research article was retired in the approved prune.
+const slug = 'research-outsourced-qa-sample-size-decision';
+const prerender = JSON.parse(fs.readFileSync('.next/prerender-manifest.json', 'utf8'));
 const renderer = fs.readFileSync('app/research/[slug]/page.tsx', 'utf8');
-const start = record.indexOf("slug:'research-outsourced-qa-sample-size-decision'");
-const end = record.indexOf("\n}),", start);
+const sitemap = fs.readFileSync('app/sitemap.xml/route.ts', 'utf8');
+const legacyMetadata = JSON.parse(fs.readFileSync('app/aug19-meta.json', 'utf8'));
+assert.ok(!researchPosts.some(post => post.slug === slug), 'Retired QA article is still listed');
+assert.ok(!Object.hasOwn(legacyMetadata, slug), 'Retired QA article still has legacy sitemap metadata');
+assert.ok(!Object.hasOwn(prerender.routes, `/research/${slug}`), 'Retired QA article is still prerendered');
+assert.ok(!fs.existsSync(`.next/server/app/research/${slug}.html`), 'Retired QA article still has a built page');
+assert.match(renderer, /if \(!post\) notFound\(\)/);
+assert.match(sitemap, /researchPosts\.map\(post=>`\/research\/\$\{post\.slug\}`\)/);
 
-if (start < 0 || end < start) throw new Error('QA sample research record was not found.');
-const selected = record.slice(start, end);
-const serviceStart = selected.indexOf('service:{');
-const serviceEnd = selected.indexOf('},\n body:', serviceStart);
-if (serviceStart < 0 || serviceEnd < serviceStart) throw new Error('QA sample service handoff was not found.');
-const handoff = selected.slice(serviceStart, serviceEnd + 1);
-if (!selected.includes("updated:'2026-10-05'")) throw new Error('QA sample handoff is missing its updated date.');
-for (const required of [
-  "service:{heading:'Turn the sampling charter into a review lane'",
-  "href:'/services/quality-audit-support'",
-  "label:'Review Quality Audit Support'",
-  'Your manager still decides the review boundary, corrective action, and any change to the work lane.',
-]) {
-  if (!handoff.includes(required)) throw new Error(`QA sample handoff missing: ${required}`);
-}
-for (const retired of ['guarantee', 'approve the work lane', 'decides whether the sample is correct']) {
-  if (handoff.includes(retired)) throw new Error(`QA sample handoff contains unsafe wording: ${retired}`);
-}
+// Preserve the generic bounded handoff and modified-date rendering for future research.
 for (const required of [
   "const updated = 'updated' in post",
   'post.service',
@@ -31,6 +24,10 @@ for (const required of [
   'dateModified:',
   'article:modified_time',
 ]) {
-  if (!renderer.includes(required)) throw new Error(`Research renderer is missing the QA sample handoff contract: ${required}`);
+  assert.ok(renderer.includes(required), `Research renderer is missing: ${required}`);
 }
-console.log('PASS: QA sample research record has the bounded Quality Audit Support handoff.');
+const playbooks = JSON.parse(fs.readFileSync('app/services/service-playbooks.json', 'utf8'));
+const quality = playbooks['quality-audit-support'];
+assert.ok(quality && quality.handoff && quality.workflow.length === 3, 'Quality Audit Support needs a reviewable workflow and handoff');
+assert.ok(Object.hasOwn(prerender.routes, '/services/quality-audit-support'), 'Quality Audit Support is missing from the build');
+console.log('PASS: Retired QA research stays unpublished, research handoff rendering remains available, and Quality Audit Support is built.');
