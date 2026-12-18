@@ -61,6 +61,32 @@ test('all services have page-specific operational depth',()=>{
   assert.match(shared,/data-photo-frame/);
 });
 
+test('all service pages include unique expanded operational content and responsive photography',()=>{
+  const playbooks=JSON.parse(read('app/services/service-playbooks.json'));
+  const expansion=JSON.parse(read('app/services/service-expansion.json'));
+  const photos=JSON.parse(read('app/services/service-body-photos.json'));
+  const slugs=Object.keys(playbooks).sort();
+  assert.deepEqual(Object.keys(expansion).sort(),slugs);
+  assert.deepEqual(Object.keys(photos).sort(),slugs);
+  for(const slug of slugs){
+    const entry=expansion[slug];
+    for(const key of ['overview','challenge','tools','onboarding','performance']) assert.ok(entry[key].split(/\s+/).length>=20,slug+' '+key);
+    assert.equal(entry.dailyTasks.length,3,slug);
+    assert.equal(entry.industries.length,3,slug);
+    assert.ok(entry.faq.question&&entry.faq.answer,slug);
+    assert.equal(entry.related.length,3,slug);
+    assert.ok(entry.related.every(related=>related!==slug&&slugs.includes(related)),slug);
+    for(const key of ['src','small']) assert.ok(fs.statSync(path.join(process.cwd(),'public',photos[slug][key])).size>0,slug+' '+key);
+    assert.ok(photos[slug].alt.length>25,slug);
+  }
+  for(const field of ['overview','challenge','tools','onboarding','performance']) assert.equal(new Set(slugs.map(slug=>expansion[slug][field])).size,slugs.length,field);
+  assert.equal(new Set(slugs.map(slug=>photos[slug].src)).size,slugs.length);
+  const shared=read('app/inner-pages.tsx');
+  for(const term of ['Common business challenges','Operational benefits','Daily tasks and workloads','Tools and systems','Who this service supports','Staffing and onboarding','Communication and performance management','Book a free discovery call']) assert.ok(shared.includes(term),term);
+  assert.match(shared,/playbook\.faq, expansion\.faq/);
+  assert.match(shared,/loading="lazy" decoding="async"/);
+});
+
 test('editorial details gain TOC, related links, and conversion CTA',()=>{
   const s=read('app/editorial-navigator.tsx');
   for(const term of ['On this page','Related reading','Discuss this workflow','IntersectionObserver','details']) assert.match(s,new RegExp(term));

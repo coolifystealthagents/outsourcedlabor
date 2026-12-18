@@ -5,7 +5,9 @@ import {InnerMotion} from './inner-motion';
 import servicePlaybooks from './services/service-playbooks.json';
 import servicePhotoFraming from './services/service-photo-framing.json';
 import serviceReviews from './services/service-reviews.json';
-import type { ServiceBrief } from './services/published-service-data';
+import { serviceBriefs, type ServiceBrief } from './services/published-service-data';
+import serviceExpansion from './services/service-expansion.json';
+import serviceBodyPhotos from './services/service-body-photos.json';
 import ScopeExample from './services/ScopeExample';
 import './inner-pages.css';
 const d=data;
@@ -28,7 +30,9 @@ function WorkflowIcon({index}: {index: number}) {
 
 export function ServiceDetail({content:s, brief, presentation}: {content:ServiceContent; brief?:ServiceBrief; presentation?:ServicePresentation}) {
   const photo = presentation ?? d.services.find(x=>x.slug===s.slug)!;
-  const related = d.services.filter(x=>x.slug!==s.slug).slice(0,3);
+  const expansion = serviceExpansion[s.slug as keyof typeof serviceExpansion];
+  const bodyPhoto = serviceBodyPhotos[s.slug as keyof typeof serviceBodyPhotos];
+  const related = expansion.related.map(slug => ({ slug, title: d.services.find(service => service.slug === slug)?.title ?? serviceBriefs[slug]!.title, lead: servicePlaybooks[slug as keyof typeof servicePlaybooks].lead }));
   const playbook = servicePlaybooks[s.slug as keyof typeof servicePlaybooks];
   const framing = servicePhotoFraming[s.slug as keyof typeof servicePhotoFraming];
   const review = serviceReviews[s.slug as keyof typeof serviceReviews];
@@ -38,7 +42,7 @@ export function ServiceDetail({content:s, brief, presentation}: {content:Service
   const scope = presentation ? playbook.scope : s.work;
   const outputs = [...new Set([...s.outputs, ...(brief ? [brief.deliverable] : [])])];
   const originalFaqs = [...s.faqs, ...(brief && !presentation ? brief.questions : [])];
-  const faqs = [...originalFaqs.filter((value,index,all)=>all.findIndex(x=>x.question===value.question)===index), playbook.faq];
+  const faqs = [...originalFaqs.filter((value,index,all)=>all.findIndex(x=>x.question===value.question)===index), playbook.faq, expansion.faq];
   const reviewFaq = review ? {question:'Who reviews this exception?',answer:`${review.owner}. Keep the item open with its source references and next action until the owner confirms the outcome.`} : undefined;
   const schema = {'@context':'https://schema.org','@graph':[
     {'@type':'Service',name:photo.title,description:photo.description,url:'https://'+d.domain+'/services/'+s.slug,image:'https://'+d.domain+image,provider:{'@type':'Organization',name:d.brand,url:'https://'+d.domain}},
@@ -67,23 +71,29 @@ export function ServiceDetail({content:s, brief, presentation}: {content:Service
       <a href="#scope">Scope</a><a href="#mapped-handoff">Responsibilities</a><a href="#mapped-workflow">Workflow</a><a href="#mapped-example">Use cases</a><a href="#mapped-faq">FAQ</a>
     </nav>
 
-    <section className="ip-wrap ip-fit" id="scope">
-      <div><h2>Where this support helps</h2><p className="ip-audience">{presentation?playbook.audience:s.audience.join(' ')}</p></div>
-      <div>{!presentation&&<p className="ip-intro">{s.problem}</p>}<p>{playbook.benefit}</p></div>
+    <section className="ip-wrap ip-fit ol-overview" id="scope">
+      <div><h2>Where this support helps</h2><p className="ip-intro">{expansion.overview}</p><p className="ip-audience">{presentation?playbook.audience:s.audience.join(' ')}</p>{!presentation&&<p>{s.problem}</p>}</div>
+      <div className="ol-challenge"><h3>Common business challenges</h3><p>{expansion.challenge}</p><h3>Operational benefits</h3><p>{playbook.benefit}</p></div>
     </section>
 
     <section className="ip-scope" id="mapped-handoff"><div className="ip-wrap">
       <div className="ip-section-heading"><h2>What you can delegate</h2></div>
       <div className="ip-scope-grid">
-        <article><h3>Responsibilities</h3><Items items={scope}/></article>
+        <article><h3>Key responsibilities</h3><Items items={scope}/><h3 className="ol-daily-title">Daily tasks and workloads</h3><Items items={expansion.dailyTasks}/></article>
         <article><h3>What you receive</h3><p>{playbook.handoff}</p><Items items={outputs}/></article>
       </div>
       <details className="ip-inputs" open><summary>What to prepare</summary><p>{playbook.starter}</p>{!presentation&&<Items items={s.inputs}/>}</details>
     </div></section>
 
+    <section className="ip-wrap ol-integration" aria-labelledby="integration-title">
+      <figure className="ol-context-photo"><img src={bodyPhoto.src} srcSet={`${bodyPhoto.small} 640w, ${bodyPhoto.src} 1200w`} sizes="(max-width: 700px) calc(100vw - 36px), 440px" width="1200" height="800" alt={bodyPhoto.alt} loading="lazy" decoding="async"/></figure>
+      <div><h2 id="integration-title">Fit into your existing operations</h2><h3>Tools and systems</h3><p>{expansion.tools}</p><h3>Who this service supports</h3><Items items={expansion.industries}/></div>
+    </section>
+
     <section className="ip-wrap ip-workflow" id="mapped-workflow">
       <div className="ip-section-heading"><h2>How the work runs</h2></div>
       <ol className="ip-workflow-grid">{playbook.workflow.map((step,i)=><li key={step}><span className="ip-workflow-icon"><WorkflowIcon index={i}/></span><h3>{workflowTitles[i]}</h3><p>{step}</p></li>)}</ol>
+      <div className="ol-staffing"><article><h3>Staffing and onboarding</h3><p>{expansion.onboarding}</p></article><article><h3>Communication and performance management</h3><p>{expansion.performance}</p></article></div>
       {!presentation&&s.workflow.length>0&&<details className="ip-inputs"><summary>Plan the first sample</summary><Items items={s.workflow}/></details>}
     </section>
 
@@ -106,18 +116,18 @@ export function ServiceDetail({content:s, brief, presentation}: {content:Service
     {brief&&<div className="ip-wrap ol-scope-example"><ScopeExample id={brief.title}/></div>}
 
     <section className="ip-wrap ip-faq" id="mapped-faq">
-      <div><h2>Frequently asked questions</h2><p>Agree on access, responsibilities and approvals before work begins.</p></div>
+      <div><h2>Frequently asked questions</h2><p>Questions about {photo.title.toLowerCase()} scope, review and authority.</p></div>
       <div>{faqs.map(x=><details key={x.question}><summary>{x.question}</summary><p>{x.answer}</p></details>)}{reviewFaq&&<details data-service-review-faq=""><summary>{reviewFaq.question}</summary><p>{reviewFaq.answer}</p></details>}</div>
     </section>
 
     <section className="ip-wrap ip-related">
       <div className="ip-section-heading"><h2>Related services</h2></div>
-      <div className="ip-related-grid">{related.map(x=><a href={'/services/'+x.slug} key={x.slug}><div><img src={x.image} style={{objectPosition:x.position}} alt={x.alt} width="900" height="600" loading="lazy"/></div><h3>{x.title}</h3><p>{x.description}</p><span>Explore service ↗</span></a>)}</div>
+      <div className="ip-related-grid ol-related-links">{related.map(x=><a href={'/services/'+x.slug} key={x.slug}><h3>{x.title}</h3><p>{x.lead}</p><span>Explore service ↗</span></a>)}</div>
     </section>
 
     <section className="ip-closing"><div className="ip-wrap">
-      <div><h2>Plan your first handoff</h2><p>Discuss {photo.title.toLowerCase()} requirements, the first work sample, timing and who will review the result.</p></div>
-      <Button>Discuss this service</Button>
+      <div><h2>Plan your first handoff</h2><p>Book a free discovery call to discuss {photo.title.toLowerCase()}, your systems, the first work sample and how the role fits into your team.</p></div>
+      <Button>Book a free discovery call</Button>
     </div></section>
   </div>;
 }

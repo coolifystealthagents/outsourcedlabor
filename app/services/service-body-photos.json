@@ -1,0 +1,182 @@
+{
+  "workforce-scheduling": {
+    "src": "/service-workflows/workforce-scheduling.webp",
+    "small": "/service-workflows/workforce-scheduling-640.webp",
+    "alt": "Operations colleagues reviewing a shift roster at an office desk."
+  },
+  "sop-documentation": {
+    "src": "/service-workflows/sop-documentation.webp",
+    "small": "/service-workflows/sop-documentation-640.webp",
+    "alt": "Process documentation specialist comparing a checklist with an operations colleague."
+  },
+  "order-operations": {
+    "src": "/service-workflows/order-operations.webp",
+    "small": "/service-workflows/order-operations-640.webp",
+    "alt": "Order operations specialist reviewing a packing record at a fulfillment desk."
+  },
+  "vendor-coordination": {
+    "src": "/service-workflows/vendor-coordination.webp",
+    "small": "/service-workflows/vendor-coordination-640.webp",
+    "alt": "Operations colleagues checking supplier purchase and delivery records."
+  },
+  "inventory-administration": {
+    "src": "/service-workflows/inventory-administration.webp",
+    "small": "/service-workflows/inventory-administration-640.webp",
+    "alt": "Inventory coordinator reviewing stock count records near organized shelves."
+  },
+  "crm-data-stewardship": {
+    "src": "/service-workflows/crm-data-stewardship.webp",
+    "small": "/service-workflows/crm-data-stewardship-640.webp",
+    "alt": "Data stewardship specialist checking customer records and a quality checklist."
+  },
+  "procurement-follow-up": {
+    "src": "/service-workflows/procurement-follow-up.webp",
+    "small": "/service-workflows/procurement-follow-up-640.webp",
+    "alt": "Procurement coordinator reviewing a purchase record and follow-up notes."
+  },
+  "quality-audit-support": {
+    "src": "/service-workflows/quality-audit-support.webp",
+    "small": "/service-workflows/quality-audit-support-640.webp",
+    "alt": "Quality support colleagues comparing an evidence document with a checklist."
+  },
+  "workforce-reporting": {
+    "src": "/service-workflows/workforce-reporting.webp",
+    "small": "/service-workflows/workforce-reporting-640.webp",
+    "alt": "Workforce reporting analyst reviewing attendance records with a colleague."
+  },
+  "operations-dispatch": {
+    "src": "/service-workflows/operations-dispatch.webp",
+    "small": "/service-workflows/operations-dispatch-640.webp",
+    "alt": "Dispatcher reviewing a route list at an operations desk."
+  },
+  "logistics-exception-management": {
+    "src": "/service-workflows/logistics-exception-management.webp",
+    "small": "/service-workflows/logistics-exception-management-640.webp",
+    "alt": "Logistics coordinator reviewing shipment exception records and a laptop."
+  },
+  "logistics-dispatch-outsourcing": {
+    "src": "/service-workflows/logistics-dispatch-outsourcing.webp",
+    "small": "/service-workflows/logistics-dispatch-outsourcing-640.webp",
+    "alt": "Dispatch professional reviewing routing paperwork at a logistics desk."
+  },
+  "shipment-tracking-and-status-support": {
+    "src": "/service-workflows/shipment-tracking-and-status-support.webp",
+    "small": "/service-workflows/shipment-tracking-and-status-support-640.webp",
+    "alt": "Shipment tracking specialist checking milestone references at a laptop."
+  },
+  "logistics-order-processing-outsourcing": {
+    "src": "/service-workflows/logistics-order-processing-outsourcing.webp",
+    "small": "/service-workflows/logistics-order-processing-outsourcing-640.webp",
+    "alt": "Back-office logistics specialist organizing order and claims paperwork."
+  },
+  "freight-brokerage-back-office-support": {
+    "src": "/service-workflows/freight-brokerage-back-office-support.webp",
+    "small": "/service-workflows/freight-brokerage-back-office-support-640.webp",
+    "alt": "Freight support coordinator reviewing carrier documents with colleagues."
+  },
+  "demand-forecasting-support": {
+    "src": "/service-workflows/demand-forecasting-support.webp",
+    "small": "/service-workflows/demand-forecasting-support-640.webp",
+    "alt": "Planning analyst comparing inventory and demand worksheets."
+  },
+  "accounts-payable-outsourcing-philippines": {
+    "src": "/service-workflows/accounts-payable-outsourcing-philippines.webp",
+    "small": "/service-workflows/accounts-payable-outsourcing-philippines-640.webp",
+    "alt": "Accounts payable specialist checking supplier invoices at a desk."
+  },
+  "vendor-statement-reconciliation": {
+    "src": "/service-workflows/vendor-statement-reconciliation.webp",
+    "small": "/service-workflows/vendor-statement-reconciliation-640.webp",
+    "alt": "Finance support colleagues comparing supplier statements and invoice records."
+  },
+  "vendor-payment-scheduling": {
+    "src": "/service-workflows/vendor-payment-scheduling.webp",
+    "small": "/service-workflows/vendor-payment-scheduling-640.webp",
+    "alt": "Finance assistant reviewing payment dates and invoice approvals."
+  },
+  "month-end-ap-close-support": {
+    "src": "/service-workflows/month-end-ap-close-support.webp",
+    "small": "/service-workflows/month-end-ap-close-support-640.webp",
+    "alt": "Accounting support specialist organizing month-end close records."
+  },
+  "customer-database-updating": {
+    "src": "/service-workflows/customer-database-updating.webp",
+    "small": "/service-workflows/customer-database-updating-640.webp",
+    "alt": "Customer database specialist reviewing approved call notes at a workstation."
+  },
+  "sales-list-cleaning-and-suppression": {
+    "src": "/service-workflows/sales-list-cleaning-and-suppression.webp",
+    "small": "/service-workflows/sales-list-cleaning-and-suppression-640.webp",
+    "alt": "CRM support specialist checking contact records and duplicate-review notes."
+  },
+  "b2b-account-research": {
+    "src": "/service-workflows/b2b-account-research.webp",
+    "small": "/service-workflows/b2b-account-research-640.webp",
+    "alt": "Business researcher comparing account evidence on a laptop and notebook."
+  },
+  "buying-signal-monitoring": {
+    "src": "/service-workflows/buying-signal-monitoring.webp",
+    "small": "/service-workflows/buying-signal-monitoring-640.webp",
+    "alt": "Research analyst reviewing public company updates and an event log."
+  },
+  "account-mapping-service": {
+    "src": "/service-workflows/account-mapping-service.webp",
+    "small": "/service-workflows/account-mapping-service-640.webp",
+    "alt": "Sales operations researchers organizing company and stakeholder information."
+  },
+  "outbound-response-tracking": {
+    "src": "/service-workflows/outbound-response-tracking.webp",
+    "small": "/service-workflows/outbound-response-tracking-640.webp",
+    "alt": "Sales operations specialist reviewing response records and follow-up notes."
+  },
+  "lead-research-virtual-assistant": {
+    "src": "/service-workflows/lead-research-virtual-assistant.webp",
+    "small": "/service-workflows/lead-research-virtual-assistant-640.webp",
+    "alt": "Lead researcher cross-checking company information and qualification criteria."
+  },
+  "project-manager-outsourcing": {
+    "src": "/service-workflows/project-manager-outsourcing.webp",
+    "small": "/service-workflows/project-manager-outsourcing-640.webp",
+    "alt": "Project coordinator discussing task dependencies with a teammate."
+  },
+  "philippines-staffing-recruitment": {
+    "src": "/service-workflows/philippines-staffing-recruitment.webp",
+    "small": "/service-workflows/philippines-staffing-recruitment-640.webp",
+    "alt": "Recruitment coordinator organizing candidate records at an office desk."
+  },
+  "remote-procurement-spend-analysis-philippines": {
+    "src": "/service-workflows/remote-procurement-spend-analysis-philippines.webp",
+    "small": "/service-workflows/remote-procurement-spend-analysis-philippines-640.webp",
+    "alt": "Procurement analyst reviewing supplier spend and category worksheets."
+  },
+  "outsourced-customer-escalation-management-philippines": {
+    "src": "/service-workflows/outsourced-customer-escalation-management-philippines.webp",
+    "small": "/service-workflows/outsourced-customer-escalation-management-philippines-640.webp",
+    "alt": "Customer support specialist documenting an escalation at a workstation."
+  },
+  "remote-product-data-entry-services-philippines": {
+    "src": "/service-workflows/remote-product-data-entry-services-philippines.webp",
+    "small": "/service-workflows/remote-product-data-entry-services-philippines-640.webp",
+    "alt": "Catalog assistant reviewing product information beside a sample package."
+  },
+  "remote-customer-feedback-analysis-philippines": {
+    "src": "/service-workflows/remote-customer-feedback-analysis-philippines.webp",
+    "small": "/service-workflows/remote-customer-feedback-analysis-philippines-640.webp",
+    "alt": "Customer feedback analyst reviewing and grouping comments with a colleague."
+  },
+  "outsourced-bookkeeping-services": {
+    "src": "/service-workflows/outsourced-bookkeeping-services.webp",
+    "small": "/service-workflows/outsourced-bookkeeping-services-640.webp",
+    "alt": "Bookkeeping assistant checking receipts and transaction records."
+  },
+  "payroll-reporting-services": {
+    "src": "/service-workflows/payroll-reporting-services.webp",
+    "small": "/service-workflows/payroll-reporting-services-640.webp",
+    "alt": "Payroll reporting assistant reviewing approved time and attendance records."
+  },
+  "client-success-administrator": {
+    "src": "/service-workflows/client-success-administrator.webp",
+    "small": "/service-workflows/client-success-administrator-640.webp",
+    "alt": "Customer success colleagues reviewing onboarding tasks and client status notes."
+  }
+}
