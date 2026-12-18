@@ -29,11 +29,32 @@ test('contact experience has the approved ten reviews and team plate',()=>{
 });
 
 test('all services have page-specific operational depth',()=>{
-  const details=read('app/service-details.ts');
-  assert.equal((details.match(/^  '[^']+': \{/gm)||[]).length,10);
-  for(const term of ['inputs','outcomes','scenarios','quality','faqs','imageAlt']) assert.match(details,new RegExp(term));
+  const native=JSON.parse(read('app/refresh-data.json')).services;
+  const briefs=JSON.parse(read('app/services/published-service-data.json'));
+  const playbooks=JSON.parse(read('app/services/service-playbooks.json'));
+  const framing=JSON.parse(read('app/services/service-photo-framing.json'));
+  const slugs=[...new Set([...native.map(service=>service.slug),...Object.keys(briefs)])].sort();
+  assert.equal(slugs.length,36);
+  assert.deepEqual(Object.keys(playbooks).sort(),slugs);
+  assert.deepEqual(Object.keys(framing).sort(),slugs);
+  for(const slug of slugs){
+    const playbook=playbooks[slug];
+    for(const field of ['audience','lead','benefit','starter','handoff']) assert.ok(playbook[field].trim(),slug+' '+field);
+    assert.equal(playbook.scope.length,3,slug);
+    assert.equal(playbook.workflow.length,3,slug);
+    assert.ok(playbook.faq.question&&playbook.faq.answer,slug);
+    const original=native.find(service=>service.slug===slug);
+    const image=briefs[slug]?.photo??original?.image;
+    assert.ok(fs.statSync(path.join(process.cwd(),'public',image)).size>0,slug);
+    assert.ok(framing[slug].width>0&&framing[slug].height>0,slug);
+  }
+  for(const field of ['lead','benefit','handoff']) assert.equal(new Set(slugs.map(slug=>playbooks[slug][field])).size,slugs.length,field);
   const page=read('app/services/[slug]/page.tsx');
-  for(const heading of ['Inputs your team provides','Outputs you can review','Quality controls','FAQ']) assert.match(page,new RegExp(heading));
+  assert.match(page,/ServiceDetail content=\{content\}/);
+  const shared=read('app/inner-pages.tsx');
+  for(const heading of ['What to prepare','What you receive','Quality checks','Frequently asked questions','Practical use cases']) assert.ok(shared.includes(heading),heading);
+  assert.match(shared,/data-service-review-faq/);
+  assert.match(shared,/data-photo-frame/);
 });
 
 test('editorial details gain TOC, related links, and conversion CTA',()=>{

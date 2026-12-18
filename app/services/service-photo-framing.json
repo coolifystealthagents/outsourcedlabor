@@ -1,0 +1,182 @@
+{
+  "workforce-scheduling": {
+    "width": 2200,
+    "height": 1467,
+    "position": "50% 50%"
+  },
+  "sop-documentation": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "order-operations": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "vendor-coordination": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "inventory-administration": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "crm-data-stewardship": {
+    "width": 2200,
+    "height": 1467,
+    "position": "50% 50%"
+  },
+  "procurement-follow-up": {
+    "width": 2200,
+    "height": 1650,
+    "position": "50% 50%"
+  },
+  "quality-audit-support": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "workforce-reporting": {
+    "width": 2200,
+    "height": 1467,
+    "position": "50% 50%"
+  },
+  "operations-dispatch": {
+    "width": 2200,
+    "height": 3300,
+    "position": "50% 84%"
+  },
+  "logistics-exception-management": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "logistics-dispatch-outsourcing": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "shipment-tracking-and-status-support": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "logistics-order-processing-outsourcing": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "freight-brokerage-back-office-support": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "demand-forecasting-support": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "accounts-payable-outsourcing-philippines": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "vendor-statement-reconciliation": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "vendor-payment-scheduling": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "month-end-ap-close-support": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "customer-database-updating": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "sales-list-cleaning-and-suppression": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "b2b-account-research": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "buying-signal-monitoring": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "account-mapping-service": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "outbound-response-tracking": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "lead-research-virtual-assistant": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "project-manager-outsourcing": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "philippines-staffing-recruitment": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "remote-procurement-spend-analysis-philippines": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "outsourced-customer-escalation-management-philippines": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "remote-product-data-entry-services-philippines": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "remote-customer-feedback-analysis-philippines": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "outsourced-bookkeeping-services": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "payroll-reporting-services": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  },
+  "client-success-administrator": {
+    "width": 1376,
+    "height": 768,
+    "position": "50% 50%"
+  }
+}

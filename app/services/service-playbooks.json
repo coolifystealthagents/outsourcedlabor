@@ -1,0 +1,758 @@
+{
+  "workforce-scheduling": {
+    "audience": "Operations managers with recurring shifts, multiple locations and changing worker availability.",
+    "benefit": "A traceable roster draft exposes coverage gaps, qualification conflicts and pending approvals before the schedule reaches the team.",
+    "starter": "Share an approved shift template, location coverage minimums, availability changes, role qualifications and the manager who releases schedules.",
+    "scope": [
+      "Collect availability and approved leave",
+      "Prepare draft coverage by role and location",
+      "Record proposed swaps and unresolved staffing gaps"
+    ],
+    "workflow": [
+      "Reconcile availability against the current roster and published coverage rules.",
+      "Draft shifts and flag missing qualifications, coverage gaps and overtime concerns.",
+      "Return proposed changes with the affected shift and approval owner before publication."
+    ],
+    "faq": {
+      "question": "How do you handle a last-minute coverage gap?",
+      "answer": "Flag the affected shift, qualifications and approved replacement options. The shift manager approves staffing or overtime changes before the roster is updated."
+    },
+    "lead": "Prepare shift drafts, reconcile staff availability and surface coverage gaps for manager review before schedules go live.",
+    "handoff": "A coverage comparison by role and shift, proposed swaps and an approval record for each exception."
+  },
+  "sop-documentation": {
+    "audience": "Operations leads whose routine work depends on inconsistent verbal instructions or outdated checklists.",
+    "benefit": "A versioned procedure gives a new colleague a usable sequence and makes exceptions, system owners and review points easier to find.",
+    "starter": "Provide one current procedure, an approved example, process owner, tool permissions and the current document version.",
+    "scope": [
+      "Map the existing workflow and exception paths",
+      "Draft procedures, checklists and training references",
+      "Track revisions and approval history"
+    ],
+    "workflow": [
+      "Walk through a representative task and document the actual steps, inputs and responsible roles.",
+      "Draft a sequence with source links, decision points and exception paths in the approved template.",
+      "Run a sample with the process owner and record accepted corrections before publishing."
+    ],
+    "faq": {
+      "question": "Who approves changes to a procedure?",
+      "answer": "The process owner approves instructions, policy changes and access rules. The assistant drafts and maintains controlled copies after review."
+    },
+    "lead": "Turn approved process walkthroughs into versioned instructions, checklists and training references your team can review and maintain.",
+    "handoff": "A documented step sequence, source references, named procedure owner and revision history."
+  },
+  "order-operations": {
+    "audience": "Fulfillment teams working across order queues, warehouse records and customer status requests.",
+    "benefit": "One order worklist exposes mismatched quantities, partial shipments and unresolved promises before a customer update is issued.",
+    "starter": "Bring a released order sample, SKU references, status definitions, warehouse liaison and rules for split orders or holds.",
+    "scope": [
+      "Validate order lines and destination data",
+      "Reconcile fulfillment events and partial shipments",
+      "Prepare approved status updates and exception handoffs"
+    ],
+    "workflow": [
+      "Check order identifiers, quantities, destination and authorized booking or warehouse status.",
+      "Reconcile available fulfillment events and hold conflicting lines for the responsible team.",
+      "Provide a status record with last verified event, open exceptions and next owner."
+    ],
+    "faq": {
+      "question": "Can an assistant release a held order?",
+      "answer": "The fulfillment or commercial owner approves releases, cancellations, substitutions and credits. The assistant records evidence and prepares the requested update."
+    },
+    "lead": "Keep order details, fulfillment progress and customer handoffs current, with unresolved quantities and delivery exceptions routed to the appropriate owner.",
+    "handoff": "An order-line status list showing quantities confirmed, partial shipments, last update and next action."
+  },
+  "vendor-coordination": {
+    "audience": "Purchasing teams tracking open orders, supplier confirmations and missed delivery dates.",
+    "benefit": "Separating the confirmed purchase terms from proposed changes helps the buyer judge supply risks without accidentally accepting a new commitment.",
+    "starter": "Share purchase orders, approved supplier contacts, expected dates, communication templates and the buyer who approves revised terms.",
+    "scope": [
+      "Track supplier confirmations and promised dates",
+      "Collect revised quantities, terms and delivery proposals",
+      "Route discrepancies and follow-ups to the buyer"
+    ],
+    "workflow": [
+      "Match the supplier contact and confirmation to the current purchase order.",
+      "Record proposed changes side by side with the authorized terms and verify outstanding quantities.",
+      "Return a dated supplier log and route unresolved delivery or commercial decisions to the buyer."
+    ],
+    "faq": {
+      "question": "Can assistants negotiate binding supplier terms?",
+      "answer": "They can collect and compare options using approved communication rules. The authorized buyer accepts prices, contract terms, quantity changes and commitments."
+    },
+    "lead": "Track purchase-order confirmations, supplier updates and delivery changes while keeping commercial commitments with your buyer.",
+    "handoff": "A supplier response log with original terms, proposed changes, promised dates and the buyer’s review queue."
+  },
+  "inventory-administration": {
+    "audience": "Warehouse and stock-control teams working across bins, count records and inventory system exceptions.",
+    "benefit": "SKU-level source records make duplicate counts, missing locations and stock-adjustment requests easier for the inventory owner to reconcile.",
+    "starter": "Share an approved SKU/location register, count sheets, unit definitions, transfer history and who can authorize stock adjustments.",
+    "scope": [
+      "Maintain SKU and bin location records",
+      "Compare counts and transfer activity with approved sources",
+      "Prepare discrepancy and reorder-review queues"
+    ],
+    "workflow": [
+      "Confirm the SKU, location, date and unit of measure on each count record.",
+      "Compare physical count evidence with system quantities and segregate disputed records.",
+      "Submit a discrepancy list and proposed corrections for stock-control approval."
+    ],
+    "faq": {
+      "question": "Who approves an inventory adjustment?",
+      "answer": "The inventory owner confirms the count and authorizes adjustments, transfers and reorder changes. The assistant prepares the source-linked discrepancy record."
+    },
+    "lead": "Maintain SKU and location records, reconcile count differences and prepare stock-adjustment questions for the inventory owner.",
+    "handoff": "An itemized count reconciliation with location, system quantity, counted quantity, variance and source date."
+  },
+  "crm-data-stewardship": {
+    "audience": "Sales and service operations teams maintaining a shared CRM across several sources and contributors.",
+    "benefit": "Consistent field mappings and traceable updates help owners distinguish completed housekeeping from suspected duplicates, permission questions and missing information.",
+    "starter": "Share field definitions, approved source order, a redacted update batch, duplicate rules and the CRM owner.",
+    "scope": [
+      "Check source identifiers and permitted CRM fields",
+      "Record routine changes with supporting evidence",
+      "Route duplicates, consent and ownership queries"
+    ],
+    "workflow": [
+      "Validate the requested change against the current record and approved evidence source.",
+      "Apply routine authorized edits and retain a before-and-after reference.",
+      "Reconcile the update log and refer ambiguous identities or protected fields to the CRM owner."
+    ],
+    "faq": {
+      "question": "Can the assistant merge CRM records?",
+      "answer": "Only the authorized CRM owner decides merges, ownership changes, consent and protected-field exceptions. The assistant prepares the evidence and proposal."
+    },
+    "lead": "Keep approved CRM fields current, trace updates back to their sources and route uncertain identities or merges to the data owner.",
+    "handoff": "A before-and-after change register with source identifiers, affected fields and held duplicate or consent questions."
+  },
+  "procurement-follow-up": {
+    "audience": "Procurement leads coordinating outstanding purchase requests, delivery commitments and supplier responses.",
+    "benefit": "A dated follow-up queue shows which requests are awaiting a confirmation and which require a buyer decision before the next purchase step.",
+    "starter": "Provide a purchase request register, approved supplier list, expected response windows and escalation owner for each pending request.",
+    "scope": [
+      "Track open purchase requests and confirmation deadlines",
+      "Request approved status updates from suppliers",
+      "Record changes and prepare escalation notes"
+    ],
+    "workflow": [
+      "Validate the request reference, buyer and current authorized status.",
+      "Follow up through approved supplier channels and capture changes with source dates.",
+      "Return a prioritized open-item queue with next action, deadline and decision owner."
+    ],
+    "faq": {
+      "question": "Can the assistant place or change an order?",
+      "answer": "The authorized buyer approves orders, supplier choices, quantities and revised terms. The assistant follows up and documents the requested decisions."
+    },
+    "lead": "Keep purchase requests and supplier confirmations moving with documented next actions, due dates and buyer-owned decisions.",
+    "handoff": "An open-purchase register with request owner, latest supplier response, expected date and escalation reason."
+  },
+  "quality-audit-support": {
+    "audience": "Operations owners gathering evidence for process reviews, internal audits and quality sampling.",
+    "benefit": "A linked evidence register helps reviewers trace a sample from the original instruction to its result and identify gaps before the audit review.",
+    "starter": "Share the approved control list, sample period, source links, evidence naming rules and who accepts or rejects findings.",
+    "scope": [
+      "Collect evidence against the approved audit sample",
+      "Track missing records and reviewer requests",
+      "Maintain a gap and remediation follow-up register"
+    ],
+    "workflow": [
+      "Confirm the scope, evidence requirements and sampling period with the control owner.",
+      "Gather authorized records and compare them to each requirement, marking missing or conflicting evidence.",
+      "Deliver the indexed evidence and unresolved gaps to the reviewer for acceptance."
+    ],
+    "faq": {
+      "question": "Can the assistant make an audit finding?",
+      "answer": "The control or audit owner judges the evidence, accepts findings and authorizes remediation. The assistant gathers and organizes information for their review."
+    },
+    "lead": "Collect approved audit evidence, check completeness against documented requirements and maintain a clear review queue for control owners.",
+    "handoff": "An evidence index with control reference, source link, sample date, gap reason and accountable reviewer."
+  },
+  "workforce-reporting": {
+    "audience": "Managers who review attendance, capacity and scheduled versus recorded staffing activity.",
+    "benefit": "A report with dated definitions and source references makes corrections and missing time records visible before managers interpret workforce performance.",
+    "starter": "Share the report period, time and attendance sources, approved definitions, prior format and the manager who approves corrections.",
+    "scope": [
+      "Compile approved staffing and attendance inputs",
+      "Reconcile gaps and revised records",
+      "Prepare dated metrics and unresolved questions"
+    ],
+    "workflow": [
+      "Confirm the reporting period, definitions and current source owners.",
+      "Reconcile recorded hours and staffing changes while preserving revised or missing values.",
+      "Return a versioned report with source links and exceptions for the manager."
+    ],
+    "faq": {
+      "question": "Can assistants decide staffing changes from a report?",
+      "answer": "They can prepare comparisons and flag differences. Managers determine staffing requirements, interpretation and any employment or payroll decisions."
+    },
+    "lead": "Prepare workforce reports from approved staffing and attendance sources, with missing records and corrections visible for manager review.",
+    "handoff": "A versioned report with period definitions, input owners, reconciled totals and correction notes."
+  },
+  "operations-dispatch": {
+    "audience": "Operations teams coordinating time-sensitive job queues across shifts, sites and field contacts.",
+    "benefit": "A live dispatch register with confirmed status and next ownership reduces uncertainty at shift handoff and makes blocked assignments visible.",
+    "starter": "Provide the dispatch queue, location or job identifiers, priority rules, released schedules and the authorized dispatcher.",
+    "scope": [
+      "Maintain the open dispatch queue",
+      "Record confirmed status and shift handoffs",
+      "Escalate delays, conflicts and unassigned work"
+    ],
+    "workflow": [
+      "Confirm released assignments and current status with the responsible dispatcher.",
+      "Track reported events and record the exact evidence for exceptions without changing authorized commitments.",
+      "Return the updated queue with unresolved jobs and the next owner at shift handoff."
+    ],
+    "faq": {
+      "question": "Can an assistant change a job assignment?",
+      "answer": "The dispatcher or responsible operations owner approves assignments, changes, safety decisions and exceptions. The assistant documents available options and updates approved records."
+    },
+    "lead": "Track released jobs, current status and shift handoffs, keeping blocked assignments and timing exceptions visible for the authorized dispatcher.",
+    "handoff": "A shift handoff with job identifier, latest verified event, assigned contact, open issue and next check."
+  },
+  "logistics-exception-management": {
+    "audience": "Logistics coordinators managing delayed pickups, damages, failed deliveries and conflicting shipment updates.",
+    "benefit": "A source-linked exception queue makes it clear what happened, who needs to respond and when the next status check is due.",
+    "starter": "Provide exception categories, shipment references, carrier contacts, status definitions and escalation rules including the authorized release owner.",
+    "scope": [
+      "Classify delivery exceptions and confirm last verified events",
+      "Maintain carrier and warehouse follow-up records",
+      "Route damage, missed pickups and release questions"
+    ],
+    "workflow": [
+      "Confirm shipment references and last verified milestone before opening the exception.",
+      "Collect carrier or receiving updates and distinguish reported delays from confirmed events.",
+      "Return the exception register with evidence, next check, owner and open decisions."
+    ],
+    "faq": {
+      "question": "Can the assistant settle a damage or delivery claim?",
+      "answer": "No. The authorized logistics or claims owner decides liability, compensation and resolution. The assistant records evidence and routes the issue."
+    },
+    "lead": "Organize missed pickups, delays, damage reports and delivery exceptions into a reviewable queue with verified shipment status and escalation ownership.",
+    "handoff": "A case-by-case record with carrier reference, last confirmed event, exception type, next check and resolution owner."
+  },
+  "logistics-dispatch-outsourcing": {
+    "audience": "Fleet and dispatch managers coordinating loads, appointment windows and coverage across shifts.",
+    "benefit": "A confirmed assignment record helps dispatchers review missed windows, open loads and capacity questions without treating an unapproved move as final.",
+    "starter": "Provide released loads, carrier and driver contact rules, appointment windows, coverage requirements and the responsible dispatcher.",
+    "scope": [
+      "Track approved load assignments and windows",
+      "Maintain driver and carrier check-in records",
+      "Document delays and shift coverage questions"
+    ],
+    "workflow": [
+      "Confirm the load, appointment window and authorized dispatch plan before processing updates.",
+      "Record check-ins, delay notices and proposed changes against the released schedule.",
+      "Reconcile open loads and hand off rebooking or capacity decisions to dispatch."
+    ],
+    "faq": {
+      "question": "Can assistants dispatch drivers independently?",
+      "answer": "They can track authorized assignments and relay approved instructions. Dispatch managers control route changes, rebooking, eligibility and safety decisions."
+    },
+    "lead": "Support the dispatch desk with approved load assignments, appointment tracking and driver check-ins while keeping rebooking and safety decisions with dispatch.",
+    "handoff": "A dated load assignment record showing pickup window, driver contact, released status and handoff items."
+  },
+  "shipment-tracking-and-status-support": {
+    "audience": "Customer operations and logistics teams responding to shipment-status questions from several channels.",
+    "benefit": "A dated status log ties updates to carrier events and separates last verified milestones from estimates or missing scans.",
+    "starter": "Share tracking IDs, approved carrier portals, TMS field definitions, update templates and escalation thresholds.",
+    "scope": [
+      "Check carrier scans and milestone history",
+      "Maintain shipment status and approved customer updates",
+      "Flag missing scans and conflicting delivery estimates"
+    ],
+    "workflow": [
+      "Match each tracking ID to its order and authorized carrier source.",
+      "Verify the most recent event and record missing or conflicting scans with time stamps.",
+      "Prepare the approved status update and send unresolved delivery questions to the owner."
+    ],
+    "faq": {
+      "question": "What happens if tracking stops updating?",
+      "answer": "Keep the last verified scan and ask the carrier for clarification. The shipping owner approves revised customer commitments or escalation decisions."
+    },
+    "lead": "Maintain reliable shipment updates from approved carrier sources, with missing scans and inconsistent delivery information visible for review.",
+    "handoff": "A shipment-by-shipment status history with event time, carrier reference, update source and follow-up deadline."
+  },
+  "logistics-order-processing-outsourcing": {
+    "audience": "Logistics teams handling booking worklists, carrier paperwork and shipment claims documentation.",
+    "benefit": "Validated booking references and visible exceptions make it easier to distinguish prepared shipments from records that still need approval.",
+    "starter": "Bring a redacted shipment order, destination and service codes, booking requirements, claims fields and the responsible coordinator.",
+    "scope": [
+      "Validate shipment references and destination codes",
+      "Prepare booking records and claims evidence packets",
+      "Track pending validation and service-level exceptions"
+    ],
+    "workflow": [
+      "Confirm source order, destination, quantities and authorized service details.",
+      "Prepare routine booking data or claims documentation and hold inconsistent fields for review.",
+      "Submit a worklist with confirmed status, unresolved validation and owner decisions."
+    ],
+    "faq": {
+      "question": "Can the assistant authorize freight claims?",
+      "answer": "The logistics or claims owner decides acceptance, carrier liability and settlements. The assistant organizes records and prepares the review packet."
+    },
+    "lead": "Prepare shipment order records, booking data and claims evidence using authorized instructions and a clear exception process.",
+    "handoff": "A booking-ready worklist with shipment references, service details, validation state and missing paperwork."
+  },
+  "freight-brokerage-back-office-support": {
+    "audience": "Freight brokers and carrier-relations teams managing check calls, appointments and load documentation.",
+    "benefit": "A consistent load file links check-call events to rate-confirmation and invoice evidence, reducing the risk of forwarding incomplete records for approval.",
+    "starter": "Share approved load references, check-call cadence, rate-confirmation format, appointment records and exception owners.",
+    "scope": [
+      "Record carrier check calls and appointment status",
+      "Organize rate confirmations and proof documents",
+      "Flag late loads, duplicate invoice references and missing evidence"
+    ],
+    "workflow": [
+      "Confirm the load number, carrier contact and latest broker-approved appointment.",
+      "Track check-call responses and attach authorized rate and shipment documentation.",
+      "Close the shift with a load queue and evidence-backed payment or delay questions for the broker."
+    ],
+    "faq": {
+      "question": "Can the assistant agree to new freight rates?",
+      "answer": "Only the authorized broker accepts rates, selects carriers and authorizes payment. The assistant documents proposals and approved instructions."
+    },
+    "lead": "Keep freight brokerage check calls, appointments and supporting documents organized so the broker can review late loads and payment questions.",
+    "handoff": "A load file with check-call history, appointment records, document references and open evidence requests."
+  },
+  "demand-forecasting-support": {
+    "audience": "Inventory planners compiling sales history, stock levels and assumptions for replenishment review.",
+    "benefit": "A dated input worksheet separates real demand history from promotion spikes, missing records and planner assumptions, making scenarios easier to review.",
+    "starter": "Provide historical sales by SKU, inventory data, lead times, event labels, forecast definitions and the planning owner.",
+    "scope": [
+      "Prepare SKU demand history and seasonality inputs",
+      "Record lead-time and stock-level assumptions",
+      "Flag potential stockout and overstock exceptions"
+    ],
+    "workflow": [
+      "Collect approved demand history, stock data and relevant promotion events.",
+      "Validate definitions and identify outliers or missing periods for planner review.",
+      "Prepare the scenario worksheet and unresolved assumptions for the planner’s decision."
+    ],
+    "faq": {
+      "question": "Can the assistant set purchasing quantities or reorder points?",
+      "answer": "The inventory planner approves forecast assumptions, reorder points, safety stock and purchase quantities. The assistant prepares the data and comparison."
+    },
+    "lead": "Organize demand history, seasonality and stock-level inputs into a forecast preparation worksheet for the responsible inventory planner.",
+    "handoff": "A SKU-level worksheet with period history, stock position, event labels, data gaps and planner questions."
+  },
+  "accounts-payable-outsourcing-philippines": {
+    "audience": "AP teams receiving recurring invoices, purchase orders and receiving documents across multiple entities.",
+    "benefit": "A structured intake log with match results and exception references helps finance distinguish review-ready invoices from disputed or incomplete records.",
+    "starter": "Share approved invoice channels, PO and receipt access, entity rules, match tolerances and the AP reviewer.",
+    "scope": [
+      "Capture invoice identifiers and required fields",
+      "Compare invoices with purchase orders and receipt evidence",
+      "Prepare validation results and exception queues"
+    ],
+    "workflow": [
+      "Validate vendor, invoice reference, entity and due date against the authorized source.",
+      "Match the invoice to purchase and receipt records within approved rules and hold differences.",
+      "Return a review-ready batch with duplicate flags and unresolved coding or approval questions."
+    ],
+    "faq": {
+      "question": "Can the assistant approve invoices or release payment?",
+      "answer": "The finance owner approves posting, coding exceptions and payment. The assistant prepares validation evidence and routes discrepancies."
+    },
+    "lead": "Prepare vendor invoice information, purchase and receipt matches and review-ready AP worklists while keeping approval and payment with finance.",
+    "handoff": "An invoice validation record with vendor ID, invoice reference, entity, match outcome and exception status."
+  },
+  "vendor-statement-reconciliation": {
+    "audience": "Accounts payable teams comparing supplier statements with source invoices, credits and ledger entries.",
+    "benefit": "An itemized reconciliation keeps missing credits, unmatched invoices and disputed balances visible for finance review instead of forcing totals to agree.",
+    "starter": "Provide the dated vendor statement, ledger export, invoice and credit references, currency rules and reconciliation owner.",
+    "scope": [
+      "Match statement lines to ledger and source documents",
+      "Separate unmatched credits, duplicates and timing differences",
+      "Prepare vendor follow-up and reviewer notes"
+    ],
+    "workflow": [
+      "Confirm statement period, vendor identity, currency and opening balance.",
+      "Match each line to current source records and record timing or value differences.",
+      "Submit the reconciled worklist with outstanding evidence and owner decisions."
+    ],
+    "faq": {
+      "question": "Can the assistant write off a discrepancy?",
+      "answer": "The AP or finance owner authorizes write-offs, credits, ledger adjustments and payment decisions. The assistant identifies and documents differences."
+    },
+    "lead": "Reconcile supplier statement lines with approved accounts payable records and identify credits, unmatched invoices and timing differences for review.",
+    "handoff": "A statement-line comparison showing amount, source document, matched status, outstanding difference and assigned reviewer."
+  },
+  "vendor-payment-scheduling": {
+    "audience": "Finance operations teams organizing payment calendars against terms, invoice status and approvals.",
+    "benefit": "A dated calendar shows which invoices are approved for consideration, which are approaching due dates and which still require authorization.",
+    "starter": "Share approved invoice status, payment terms, run dates, discount rules, hold reasons and the treasury or AP approver.",
+    "scope": [
+      "Maintain due-date and terms calendar",
+      "Flag late-payment and discount considerations",
+      "Separate ready-for-review invoices from held approvals"
+    ],
+    "workflow": [
+      "Check the invoice reference, approved status, terms and payment-run cutoff.",
+      "Prepare the proposed calendar and capture timing conflicts or discount conditions.",
+      "Route the payment list to finance with open approvals, exceptions and supporting references."
+    ],
+    "faq": {
+      "question": "Can the assistant initiate or release a payment?",
+      "answer": "The authorized finance or treasury owner controls bank access, payment approval, changes and release. The assistant prepares the scheduling record."
+    },
+    "lead": "Organize approved invoice due dates and proposed payment runs with visible terms, holds and finance-review requirements.",
+    "handoff": "A proposed run calendar identifying due dates, approved status, discounts, holds and outstanding authorization."
+  },
+  "month-end-ap-close-support": {
+    "audience": "Finance teams assembling AP close evidence, cutoff records and outstanding invoice questions.",
+    "benefit": "A close pack helps accountants identify timing differences, missing invoices and unresolved receiving records before approving period-end adjustments.",
+    "starter": "Provide the close checklist, period cutoff, open PO and receipt records, invoice register and accounting reviewer.",
+    "scope": [
+      "Track close checklist tasks and open receipts",
+      "Prepare missing-invoice and cutoff evidence",
+      "Maintain versioned questions and approved corrections"
+    ],
+    "workflow": [
+      "Confirm the period, close deadline and required evidence with finance.",
+      "Reconcile late invoices and receipts against the cutoff and flag unrecorded items.",
+      "Return a dated close packet with gaps and proposed questions for accounting review."
+    ],
+    "faq": {
+      "question": "Can an assistant determine an accrual?",
+      "answer": "An accountant or authorized finance owner decides accruals, journal entries, cutoff treatment and close approvals. The assistant compiles the evidence."
+    },
+    "lead": "Prepare accounts payable close evidence and cutoff questions so accountants can review missing invoices, receipts and proposed adjustments.",
+    "handoff": "A close-checklist packet with period cutoff evidence, late invoices, unmatched receipts and open accounting decisions."
+  },
+  "customer-database-updating": {
+    "audience": "Customer operations teams updating approved records after calls, forms and support interactions.",
+    "benefit": "Source-linked changes help reviewers distinguish verified contact updates from uncertain identities or unsupported corrections.",
+    "starter": "Share the permitted field map, approved call notes or forms, identifiers, consent rules and the database owner.",
+    "scope": [
+      "Capture approved customer fields from source notes",
+      "Validate identifiers and required formatting",
+      "Flag uncertain matches and preserve consent signals"
+    ],
+    "workflow": [
+      "Confirm permitted data and record identifiers before starting an update.",
+      "Apply routine changes from approved evidence and record any conflicts or missing fields.",
+      "Return a change log and held identity or consent questions to the database owner."
+    ],
+    "faq": {
+      "question": "How are uncertain customer matches handled?",
+      "answer": "Keep records separate until the authorized owner verifies identity and approves a merge. Do not infer a customer identity or change consent without authority."
+    },
+    "lead": "Maintain approved customer information from call notes and authorized sources, with uncertain matches and consent questions held for review.",
+    "handoff": "A field-level change log with customer ID, prior value, proposed value, source and approval state."
+  },
+  "sales-list-cleaning-and-suppression": {
+    "audience": "Revenue operations teams preparing outbound lists with approved eligibility and suppression criteria.",
+    "benefit": "A traceable cleaned list lets campaign owners review exclusions and duplicates while preserving opt-outs and the evidence behind each decision.",
+    "starter": "Provide the approved source list, accepted eligibility fields, duplicate and suppression rules, export requirements and campaign owner.",
+    "scope": [
+      "Normalize approved contact and company fields",
+      "Apply documented exclusions and suppression rules",
+      "Prepare eligible export and held-record log"
+    ],
+    "workflow": [
+      "Confirm source permissions, target fields and the current suppression register.",
+      "Apply approved cleaning rules and keep ambiguous matches or exclusions available for review.",
+      "Deliver the versioned list with suppression evidence and unresolved owner questions."
+    ],
+    "faq": {
+      "question": "Can the assistant remove an opt-out?",
+      "answer": "No. Only follow the approved consent and suppression process. The campaign or privacy owner decides eligibility, consent and exceptions."
+    },
+    "lead": "Clean approved prospect lists against documented eligibility, duplicate and suppression rules before campaign owners review the export.",
+    "handoff": "A versioned export and exclusion log showing source, duplicate flags, suppression reason and held records."
+  },
+  "b2b-account-research": {
+    "audience": "Sales or marketing teams assessing accounts against agreed business criteria.",
+    "benefit": "Dated company facts and source references make it possible to review fit without relying on guessed ownership, geography or size.",
+    "starter": "Share the account profile, inclusion and exclusion criteria, approved sources, expected fields and the owner who confirms fit.",
+    "scope": [
+      "Research public company facts and dated sources",
+      "Compare accounts with approved eligibility rules",
+      "Document uncertainty and missing information"
+    ],
+    "workflow": [
+      "Confirm the target-account definition and permitted evidence sources.",
+      "Research required facts, compare conflicting sources and mark any uncertain fields.",
+      "Return the account brief with sources and eligibility questions for the sales owner."
+    ],
+    "faq": {
+      "question": "Can the assistant determine which accounts to pursue?",
+      "answer": "They can document facts and apply agreed screening rules. The sales owner decides targeting, priorities and outreach authorization."
+    },
+    "lead": "Prepare source-backed company profiles against agreed account criteria, with uncertain facts and fit questions visible for the sales owner.",
+    "handoff": "An account brief showing verified facts, source dates, eligibility evidence and unresolved fields."
+  },
+  "buying-signal-monitoring": {
+    "audience": "Revenue teams tracking agreed company events and potential indicators of timing or change.",
+    "benefit": "A signal register separates a genuinely new event from a repost or unconfirmed reference so the sales owner has useful context for follow-up.",
+    "starter": "Share trigger definitions, approved public sources, monitored accounts, cadence and the reviewer who confirms signal relevance.",
+    "scope": [
+      "Monitor defined public business events",
+      "Verify original dates and source links",
+      "Prepare signal notes and uncertainty flags"
+    ],
+    "workflow": [
+      "Confirm monitored accounts, trigger criteria and evidence requirements.",
+      "Record qualifying events with original dates, primary source links and context.",
+      "Return the dated register and flag uncertain or duplicated signals for the owner."
+    ],
+    "faq": {
+      "question": "Does a buying signal guarantee a prospect is ready?",
+      "answer": "No. Signals are observable context. The sales owner interprets relevance, decides contact strategy and approves outreach."
+    },
+    "lead": "Track agreed public company events and business signals with original dates, source links and clear review criteria.",
+    "handoff": "A signal record showing account, event type, original date, primary source and relevance question."
+  },
+  "account-mapping-service": {
+    "audience": "Account teams organizing company structure and publicly available role information for larger opportunities.",
+    "benefit": "A source-led map gives sales owners a reviewable picture of known departments, role relationships and gaps requiring confirmation.",
+    "starter": "Provide target accounts, roles of interest, approved sources, required map format and the owner reviewing relationships.",
+    "scope": [
+      "Research public roles and organizational references",
+      "Map documented relationships and source dates",
+      "Flag former roles or ambiguous reporting lines"
+    ],
+    "workflow": [
+      "Confirm the scope and role definitions for the account map.",
+      "Collect approved public evidence and distinguish documented relationships from unconfirmed ones.",
+      "Provide the map and source list for account-owner review and targeting decisions."
+    ],
+    "faq": {
+      "question": "Can the assistant infer a reporting relationship?",
+      "answer": "Only document relationships supported by the approved evidence. Mark uncertainties for the account owner to verify or decide."
+    },
+    "lead": "Organize public account and role information into a practical relationship map with evidence links and unconfirmed details flagged.",
+    "handoff": "A role and relationship worksheet with organization, title, source date and unresolved map links."
+  },
+  "outbound-response-tracking": {
+    "audience": "Sales operations teams recording responses, referrals, opt-outs and follow-up ownership by campaign.",
+    "benefit": "A consistent disposition log lets the campaign owner understand what is open, what has been closed and which preferences must be respected.",
+    "starter": "Share approved campaign identifiers, response categories, suppression instructions, channel rules and the owner for exceptions.",
+    "scope": [
+      "Record replies and approved dispositions",
+      "Track next actions and referral or suppression updates",
+      "Prepare segment-level response summaries"
+    ],
+    "workflow": [
+      "Confirm the campaign, contact record and permitted logging rules.",
+      "Record original replies, timing and dispositions while preserving preferences and uncertain cases.",
+      "Return a dated response queue and summary for campaign review before further action."
+    ],
+    "faq": {
+      "question": "Can an assistant contact a referral immediately?",
+      "answer": "The campaign owner reviews lawful eligibility, preferences and approved contact rules before any outreach. The assistant documents the referral and original response."
+    },
+    "lead": "Maintain response dispositions, opt-outs, referrals and next-action ownership across approved outbound campaigns.",
+    "handoff": "A response history by account, campaign, channel, disposition, preference and pending owner action."
+  },
+  "lead-research-virtual-assistant": {
+    "audience": "Teams preparing prospect records that need verifiable qualification facts before outreach.",
+    "benefit": "A review-ready prospect list helps owners identify which records meet agreed criteria and which need extra evidence.",
+    "starter": "Share a small target list, qualification fields, approved research sources, date rules and the reviewer who authorizes list use.",
+    "scope": [
+      "Research permitted prospect and company facts",
+      "Record fit evidence, duplicates and missing fields",
+      "Prepare the reviewed prospect export"
+    ],
+    "workflow": [
+      "Confirm inclusion criteria, expected fields and permitted sources.",
+      "Collect verifiable facts and mark unresolved conflicts without inferring missing details.",
+      "Deliver the source-linked list and review flags for the owner’s targeting decision."
+    ],
+    "faq": {
+      "question": "Can the assistant guarantee a qualified sales lead?",
+      "answer": "They prepare evidence against agreed criteria. The sales owner verifies fit and decides campaign eligibility or outreach."
+    },
+    "lead": "Build a source-backed prospect list from approved criteria with verification dates and open eligibility questions for review.",
+    "handoff": "A prospect worksheet with qualification facts, source URLs, verification date, duplicate status and review flag."
+  },
+  "project-manager-outsourcing": {
+    "audience": "Project sponsors coordinating deliverables, milestones and cross-team follow-ups.",
+    "benefit": "A dated task and dependency record reveals blocked handoffs and proposed milestone changes before the sponsor approves a revised plan.",
+    "starter": "Share the project tracker, current milestones, named owners, status definitions and change-approval rules.",
+    "scope": [
+      "Maintain task deadlines and owner updates",
+      "Record dependency and vendor follow-up evidence",
+      "Prepare review notes and decision requests"
+    ],
+    "workflow": [
+      "Confirm the current milestones, assigned owners and status rules.",
+      "Collect updates and link dependencies, blockers and proposed changes to their sources.",
+      "Return the dated action list and route scope or timing decisions to the sponsor."
+    ],
+    "faq": {
+      "question": "Can the assistant change milestones or scope?",
+      "answer": "The sponsor or authorized project owner approves commitments, scope and schedule changes. The assistant organizes updates, options and assigned actions."
+    },
+    "lead": "Coordinate approved milestones, task updates and dependencies so project owners can see what is blocked and what needs a decision.",
+    "handoff": "A project review packet with milestone status, dependencies, owner commitments, due dates and decision requests."
+  },
+  "philippines-staffing-recruitment": {
+    "audience": "Hiring owners defining staffing requirements and coordinating screening and candidate scheduling.",
+    "benefit": "A role brief and traceable candidate-progress register help employers review appropriate criteria and scheduling constraints before selection.",
+    "starter": "Share approved role requirements, hours, interview stages, screening questions and the hiring decision owner.",
+    "scope": [
+      "Coordinate role intake and approved resume review",
+      "Maintain interview scheduling and candidate updates",
+      "Prepare a shortlist and outstanding decision register"
+    ],
+    "workflow": [
+      "Confirm role requirements, working hours and evaluation criteria with the hiring owner.",
+      "Coordinate the approved screening process and interview slots while recording candidate questions.",
+      "Return candidate records and schedule exceptions for the employer’s decision."
+    ],
+    "faq": {
+      "question": "Who makes the hiring and employment decisions?",
+      "answer": "The authorized employer or hiring manager decides candidate selection, employment terms and exceptions. The assistant supports coordination and documentation."
+    },
+    "lead": "Coordinate role requirements, approved screening steps and interview scheduling while the employer retains candidate selection and employment decisions.",
+    "handoff": "A recruitment progress register showing role criteria, screening stage, interview status and owner questions."
+  },
+  "remote-procurement-spend-analysis-philippines": {
+    "audience": "Procurement and finance teams consolidating supplier spending across approved data exports.",
+    "benefit": "A categorized spend file makes unusual vendor names, reporting gaps and uncertain classifications visible before totals inform sourcing decisions.",
+    "starter": "Provide dated purchasing and ledger exports, approved category definitions, vendor identifier rules and the procurement reviewer.",
+    "scope": [
+      "Compile approved spend sources across periods",
+      "Prepare suggested classifications and vendor mappings",
+      "Flag exceptions and reconcile totals for review"
+    ],
+    "workflow": [
+      "Confirm reporting period, source definitions and approved categories.",
+      "Normalize identifiers, compare totals and retain ambiguous classifications or vendor matches.",
+      "Provide the categorized file, source trail and questions for procurement-owner review."
+    ],
+    "faq": {
+      "question": "Can the assistant decide which suppliers to consolidate?",
+      "answer": "The procurement owner interprets spending, accepts classifications and approves supplier or sourcing decisions. The assistant prepares the evidence and comparison."
+    },
+    "lead": "Compile approved procurement spending and vendor data into a reviewable classification file with traceable exceptions.",
+    "handoff": "A categorized spend workbook with source reference, vendor mapping, reporting period, amount and classification flag."
+  },
+  "outsourced-customer-escalation-management-philippines": {
+    "audience": "Customer operations teams handling escalated support cases, unresolved complaints and sensitive handoffs.",
+    "benefit": "A linked escalation queue helps support leaders review case history, promised responses and who is authorized to resolve each exception.",
+    "starter": "Share escalation rules, case categories, approved reply examples, contact history access and the responsible resolution owner.",
+    "scope": [
+      "Record case context and prior customer interactions",
+      "Maintain tier-2 handoff and response ownership",
+      "Escalate sensitive disputes and track closure evidence"
+    ],
+    "workflow": [
+      "Confirm the case identity, current status, approved routing rule and response deadline.",
+      "Document customer history, assign the permitted next step and preserve any sensitive issue for specialist review.",
+      "Return the escalation record with owner, next action and unresolved approval."
+    ],
+    "faq": {
+      "question": "Can the assistant authorize refunds or dispute settlements?",
+      "answer": "The authorized support, finance or legal owner decides refunds, chargebacks and sensitive resolutions. The assistant documents and routes the case."
+    },
+    "lead": "Keep customer escalation histories, response ownership and unresolved issues organized for timely review by the authorized support team.",
+    "handoff": "A case register with original contact history, escalation category, due date, assigned owner and resolution state."
+  },
+  "remote-product-data-entry-services-philippines": {
+    "audience": "Catalog and ecommerce teams maintaining specifications, source feeds and product data import files.",
+    "benefit": "A validated import sheet makes missing required fields, source discrepancies and unit-of-measure changes visible before publishing.",
+    "starter": "Provide the catalog schema, approved supplier files, SKU mapping, unit rules and the publishing owner.",
+    "scope": [
+      "Maintain approved product fields and source references",
+      "Check required data, units and duplicate identifiers",
+      "Prepare validated import rows and held changes"
+    ],
+    "workflow": [
+      "Confirm source version, target schema, product identifiers and protected fields.",
+      "Enter approved product updates and validate values, units and missing attributes.",
+      "Deliver the staged import with flagged records for catalog-owner approval."
+    ],
+    "faq": {
+      "question": "Can assistants publish price or specification changes?",
+      "answer": "Only authorized catalog owners approve protected fields, pricing, material specification changes and publication. The assistant stages and validates approved updates."
+    },
+    "lead": "Prepare catalog updates from approved product information, validate required fields and hold questionable values for the publishing owner.",
+    "handoff": "A staged product import with SKU, source version, field checks, validation flags and approval status."
+  },
+  "remote-customer-feedback-analysis-philippines": {
+    "audience": "Customer experience teams combining approved survey, review and support feedback sources.",
+    "benefit": "Consistent categories and dated source notes help the reviewer distinguish recurring themes from changes in labels, sample sizes or collection channels.",
+    "starter": "Provide approved feedback extracts, category definitions, reporting period, redaction rules and the insight reviewer.",
+    "scope": [
+      "Compile and redact approved feedback examples",
+      "Apply consistent issue labels and reconcile category changes",
+      "Prepare frequency summaries and evidence for review"
+    ],
+    "workflow": [
+      "Confirm the reporting period, category definitions and permitted source material.",
+      "Tag approved feedback and record missing or changed labels, duplicates and redaction needs.",
+      "Return the summary with representative evidence and unanswered interpretation questions."
+    ],
+    "faq": {
+      "question": "Can an assistant decide the customer strategy from the analysis?",
+      "answer": "They can summarize patterns and documented examples. The responsible manager interprets evidence, decides actions and approves any external communication."
+    },
+    "lead": "Organize approved feedback into consistent issue categories and dated evidence summaries for customer experience review.",
+    "handoff": "A feedback summary showing reporting period, category definitions, frequencies, redacted examples and gaps."
+  },
+  "outsourced-bookkeeping-services": {
+    "audience": "Finance owners organizing routine transaction records and reconciliation inputs for accountant review.",
+    "benefit": "An evidence-linked preparation queue helps identify missing receipts, possible duplicates and coding questions before bookkeeping records are approved.",
+    "starter": "Share authorized transaction exports, receipt references, coding guidance, reconciliation format and accounting approver.",
+    "scope": [
+      "Collect authorized transaction and receipt records",
+      "Prepare routine coding suggestions and reconciliation evidence",
+      "Maintain a missing-document and discrepancy log"
+    ],
+    "workflow": [
+      "Confirm account, date range and permitted transaction categories.",
+      "Match source documents and organize routine records while holding uncertain items.",
+      "Return the preparation file and discrepancies for the accountable finance reviewer."
+    ],
+    "faq": {
+      "question": "Can an assistant make accounting judgments or approve a journal?",
+      "answer": "Only the qualified accountant or authorized finance owner decides accounting treatment, journal entries and final reporting. The assistant prepares records and evidence."
+    },
+    "lead": "Prepare routine transaction evidence and reconciliation records while accounting decisions remain with the responsible finance professional.",
+    "handoff": "A transaction worklist with source references, suggested category, reconciliation state and missing evidence."
+  },
+  "payroll-reporting-services": {
+    "audience": "Payroll and people operations teams gathering approved pay-cycle reports and correction records.",
+    "benefit": "A versioned reporting pack distinguishes original payroll run totals from subsequent approved corrections and highlights unresolved differences.",
+    "starter": "Provide approved payroll report exports, period definitions, access restrictions, correction records and the authorized payroll reviewer.",
+    "scope": [
+      "Compile approved pay-cycle and labor reports",
+      "Record revised register versions and differences",
+      "Prepare exception and trend questions for payroll review"
+    ],
+    "workflow": [
+      "Confirm the pay period, authorized output and restricted data-handling rules.",
+      "Reconcile report totals and document revised or missing inputs without altering pay records.",
+      "Return the dated report and exceptions for the payroll owner to approve."
+    ],
+    "faq": {
+      "question": "Can the assistant calculate final pay or determine compliance?",
+      "answer": "Authorized payroll and qualified compliance owners approve pay, deductions, regulatory interpretation and filings. The assistant organizes approved reports and flags questions."
+    },
+    "lead": "Organize approved payroll reporting inputs and document revised register totals for the authorized payroll reviewer.",
+    "handoff": "A versioned pay-cycle report with source run identifiers, totals, correction differences and unresolved questions."
+  },
+  "client-success-administrator": {
+    "audience": "Account and client success teams coordinating onboarding, milestones and ongoing client follow-ups.",
+    "benefit": "A current adoption worklist helps client owners see which commitments are complete, which are blocked and which next action needs attention.",
+    "starter": "Share the client worklist, approved onboarding milestones, communication rules, access requirements and account owner.",
+    "scope": [
+      "Maintain onboarding and adoption progress",
+      "Track meeting actions, follow-ups and dependencies",
+      "Prepare open-risk and milestone review notes"
+    ],
+    "workflow": [
+      "Confirm the account, approved milestones, responsible owners and open requirements.",
+      "Collect updates and record follow-up status and dependencies with source dates.",
+      "Return the current action list and route unmet commitments or scope questions to the account owner."
+    ],
+    "faq": {
+      "question": "Can the assistant promise a revised service commitment?",
+      "answer": "The authorized account owner approves service scope, changes, commitments and sensitive client communication. The assistant coordinates the documented next action."
+    },
+    "lead": "Maintain onboarding progress, client action items and follow-up ownership so account managers can review risks and commitments.",
+    "handoff": "An adoption worklist with milestone status, access dependency, meeting action, owner and next contact date."
+  }
+}
