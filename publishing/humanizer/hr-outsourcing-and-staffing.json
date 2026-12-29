@@ -1,0 +1,36 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/hr-outsourcing-and-staffing.md",
+  "before_sha256": "2b937d0389385300c5b4e54a2f5d86e9a90ae5d0f533e0cc5cfbcc273cfa1a7d",
+  "audit_path": "publishing/humanizer/hr-outsourcing-and-staffing.audit.md",
+  "final_sha256": "8d5cabe39260f1ce8901f42668de669549f900607f5628923835a11e6bc113cd",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "HR Outsourcing and Staffing",
+    "Introduction to HR Outsourcing and Staffing",
+    "Benefits of HR Outsourcing for Businesses",
+    "Cost savings",
+    "Access to expertise",
+    "Scalability",
+    "More time for core work",
+    "Top HR Outsourcing Companies Overview",
+    "HR Source Staffing",
+    "HR MOM LLC",
+    "A note on directory lists",
+    "How to Choose the Right HR Staffing Partner",
+    "Case Study: HR Source Staffing in Naperville, IL",
+    "Future Trends in HR Outsourcing",
+    "Frequently asked questions",
+    "What services are typically included in HR outsourcing?",
+    "How can businesses ensure quality when outsourcing HR?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
