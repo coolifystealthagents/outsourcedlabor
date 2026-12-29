@@ -8,8 +8,9 @@ export function middleware(request: NextRequest) {
   const cloudflareVisitor = request.headers.get('cf-visitor') || '';
   const cloudflareProtocol = /"scheme"\s*:\s*"(https?)"/i.exec(cloudflareVisitor)?.[1]?.toLowerCase();
   const protocol = cloudflareProtocol || forwardedProtocol || request.nextUrl.protocol.replace(':', '');
+  const productionHost = host === CANONICAL_HOST || host === `www.${CANONICAL_HOST}`;
 
-  if (host === `www.${CANONICAL_HOST}` || protocol === 'http') {
+  if (host === `www.${CANONICAL_HOST}` || (productionHost && protocol === 'http')) {
     const destination = request.nextUrl.clone();
     destination.protocol = 'https:';
     destination.hostname = CANONICAL_HOST;
