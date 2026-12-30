@@ -1,3 +1,4 @@
+import { sectionPhoto } from "../section-photos";
 import type {ReactNode} from 'react';
 import data from './refresh-data.json';
 import reviews from './refresh-reviews.json';
@@ -7,7 +8,6 @@ import servicePhotoFraming from './services/service-photo-framing.json';
 import serviceReviews from './services/service-reviews.json';
 import { serviceBriefs, type ServiceBrief } from './services/published-service-data';
 import serviceExpansion from './services/service-expansion.json';
-import serviceBodyPhotos from './services/service-body-photos.json';
 import ScopeExample from './services/ScopeExample';
 import './inner-pages.css';
 const d=data;
@@ -31,7 +31,7 @@ function WorkflowIcon({index}: {index: number}) {
 export function ServiceDetail({content:s, brief, presentation}: {content:ServiceContent; brief?:ServiceBrief; presentation?:ServicePresentation}) {
   const photo = presentation ?? d.services.find(x=>x.slug===s.slug)!;
   const expansion = serviceExpansion[s.slug as keyof typeof serviceExpansion];
-  const bodyPhoto = serviceBodyPhotos[s.slug as keyof typeof serviceBodyPhotos];
+  const bodyPhoto = sectionPhoto(s.slug, 0);
   const related = expansion.related.map(slug => ({ slug, title: d.services.find(service => service.slug === slug)?.title ?? serviceBriefs[slug]!.title, lead: servicePlaybooks[slug as keyof typeof servicePlaybooks].lead }));
   const playbook = servicePlaybooks[s.slug as keyof typeof servicePlaybooks];
   const framing = servicePhotoFraming[s.slug as keyof typeof servicePhotoFraming];
@@ -86,7 +86,7 @@ export function ServiceDetail({content:s, brief, presentation}: {content:Service
     </div></section>
 
     <section className="ip-wrap ol-integration" aria-labelledby="integration-title">
-      <figure className="ol-context-photo"><img src={bodyPhoto.src} srcSet={`${bodyPhoto.small} 640w, ${bodyPhoto.src} 1200w`} sizes="(max-width: 700px) calc(100vw - 36px), 440px" width="1200" height="800" alt={bodyPhoto.alt} loading="lazy" decoding="async"/></figure>
+      <figure className="ol-context-photo"><img src={bodyPhoto.src} width="2048" height="1374" alt={bodyPhoto.alt} loading="lazy" decoding="async"/></figure>
       <div><h2 id="integration-title">Fit into your existing operations</h2><h3>Tools and systems</h3><p>{expansion.tools}</p><h3>Who this service supports</h3><Items items={expansion.industries}/></div>
     </section>
 
