@@ -2,9 +2,9 @@
   "policy": "plain-language-humanizer-2026-12-08",
   "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
   "before_path": "publishing/humanizer/hr-outsourcing-and-staffing.md",
-  "before_sha256": "2b937d0389385300c5b4e54a2f5d86e9a90ae5d0f533e0cc5cfbcc273cfa1a7d",
+  "before_sha256": "b76464ff96f220a6b2c9ae6e0d16967cf074188b77480b6e8334acc17207cf5e",
   "audit_path": "publishing/humanizer/hr-outsourcing-and-staffing.audit.md",
-  "final_sha256": "8d5cabe39260f1ce8901f42668de669549f900607f5628923835a11e6bc113cd",
+  "final_sha256": "bf16901adf8c7c8da9206cd4011645667511f757f6ca7de0901424b0c6fdc819",
   "passes": [
     "humanize",
     "audit",

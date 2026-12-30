@@ -70,7 +70,7 @@ export const blogPosts = [
     "title": "HR Outsourcing and Staffing",
     "excerpt": "Explore the essentials of HR outsourcing and staffing, including benefits, top providers, and how to select the best partner for your business needs.",
     "minutes": 6,
-    "published": "2026-12-29",
+    "published": "2026-12-30",
     "image": "/blog/hr-outsourcing-and-staffing.png",
     "imageAlt": "HR Outsourcing and Staffing article thumbnail"
   },
@@ -90,8 +90,8 @@ export const blogPosts = [
 
 export const blogDetails = {
   "hr-outsourcing-and-staffing": {
-    "updated": "2026-12-29",
-    "published": "2026-12-29",
+    "updated": "2026-12-30",
+    "published": "2026-12-30",
     "takeaways": [
       "HR outsourcing and staffing means paying an outside firm to do some or all of your people tasks.",
       "Check each firm on its own site before you rely on a list, and compare what each firm can do for your team.",
