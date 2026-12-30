@@ -111,7 +111,7 @@ html{scroll-padding-top:88px}body{overflow-x:clip}.menu-open{overflow:hidden}.fl
 @media(min-width:901px){
   .article-shell.article-shell-toc{max-width:1180px;display:grid;grid-template-columns:minmax(0,1fr) 260px;column-gap:32px;align-items:start}
   .article-shell-toc > *:not(.o22-aside){grid-column:1;min-width:0}
-  .article-shell-toc > .o22-aside{grid-column:2;grid-row:1 / span 100;position:sticky;top:96px;width:auto;max-height:calc(100dvh - 120px);overflow-y:auto;margin:0;align-self:start}
+  .article-shell-toc > .o22-aside{grid-column:2;grid-row:1 / span 100;position:sticky;top:96px;width:auto;height:calc(100dvh - 112px);max-height:calc(100dvh - 112px);overflow-y:auto;margin:0;align-self:start}
   .article-shell-toc .article-body{max-width:none;margin:54px 0}
   .article-shell-toc .article-header{max-width:none}
 }
